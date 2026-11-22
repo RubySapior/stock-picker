@@ -143,7 +143,7 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 4.0,
+        "prev_score": 3.5,
         "score": 3.5,
         "days_above": 0,
         "confirmed": false,
@@ -165,7 +165,7 @@ window.DASH = {
       },
       "F5": {
         "prev_score": 1.7,
-        "score": 1.7,
+        "score": 1.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -180,9 +180,9 @@ window.DASH = {
       "F7": {
         "prev_score": 4.3,
         "score": 4.3,
-        "days_above": 2,
+        "days_above": 3,
         "confirmed": true,
-        "last_above_date": "2026-11-21"
+        "last_above_date": "2026-11-22"
       },
       "F8": {
         "prev_score": 3.4,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1795248110,
+    "asof_ts": 1795333728,
     "refresh_interval": 1440
   },
   "asof": "2026-11-20",
@@ -3292,7 +3292,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3328,7 +3328,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3363,7 +3363,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3393,9 +3393,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F6",
@@ -3426,7 +3426,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3460,7 +3460,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3491,7 +3491,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3499,18 +3499,18 @@ window.DASH = {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 1.7,
-      "level": 0.15,
+      "score": 1.6,
+      "level": 0.131,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0517,
-        "pct": 0.2
+        "value": -0.0582,
+        "pct": 0.173
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.2
+          "value": 0.173
         },
         {
           "label": "Gold 1d momentum",
@@ -3527,7 +3527,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-21",
+      "asof": "2026-11-22",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -6756,8 +6756,33 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-11-21 08:01:50",
+    "asof": "2026-11-22 07:48:48",
     "big_stories": [
+      {
+        "title": "T-Bills Are Beating the Nasdaq, S&P 500 and Dow This Year",
+        "link": "https://247wallst.com/investing/2026/11/21/t-bills-are-beating-the-nasdaq-sp-500-and-dow-this-year/?.tsrc=rss",
+        "ts": 1795288973,
+        "when": "Nov 21, 07:22 PM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "negative"
+      },
+      {
+        "title": "Palantir Just Dropped 25% in a Month. Is It Time to Sell, or Load Up?",
+        "link": "https://www.tikr.com/blog/palantir-just-dropped-25-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261121-gwq24w5f&.tsrc=rss",
+        "ts": 1795270955,
+        "when": "Nov 21, 02:22 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210003046.html?.tsrc=rss",
@@ -6786,21 +6811,6 @@ window.DASH = {
         "sent": "positive"
       },
       {
-        "title": "If You Invest $500 in Palantir Each Month Starting Now, This is What You’d Have in 5 Years",
-        "link": "https://247wallst.com/investing/2026/11/20/if-you-invest-500-in-palantir-each-month-starting-now-this-is-what-youd-have-in-5-years/?.tsrc=rss",
-        "ts": 1795190649,
-        "when": "Nov 20, 04:04 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Japan's Solid Export Growth Puts These ETFs in the Limelight",
         "link": "https://finance.yahoo.com/markets/stocks/articles/japans-solid-export-growth-puts-140700601.html?.tsrc=rss",
         "ts": 1795183620,
@@ -6813,19 +6823,49 @@ window.DASH = {
           "T21"
         ],
         "sent": "positive"
-      },
+      }
+    ],
+    "feed": [
       {
-        "title": "The U.S. Just Ran Its Biggest October Deficit Ever: $404 Billion",
-        "link": "https://247wallst.com/investing/2026/11/13/the-u-s-just-ran-its-biggest-october-deficit-ever-404-billion/?.tsrc=rss",
-        "ts": 1794582235,
-        "when": "Nov 13, 03:03 PM",
+        "title": "T-Bills Are Beating the Nasdaq, S&P 500 and Dow This Year",
+        "link": "https://247wallst.com/investing/2026/11/21/t-bills-are-beating-the-nasdaq-sp-500-and-dow-this-year/?.tsrc=rss",
+        "ts": 1795288973,
+        "when": "Nov 21, 07:22 PM",
         "ticker": "SGOV",
         "industry": "Equities",
         "theory": [],
         "sent": "negative"
-      }
-    ],
-    "feed": [
+      },
+      {
+        "title": "Palantir Just Dropped 25% in a Month. Is It Time to Sell, or Load Up?",
+        "link": "https://www.tikr.com/blog/palantir-just-dropped-25-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261121-gwq24w5f&.tsrc=rss",
+        "ts": 1795270955,
+        "when": "Nov 21, 02:22 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Alex Karp Wants to Sell $100 Million of Palantir Stock as It Slides",
+        "link": "https://247wallst.com/investing/2026/11/21/alex-karp-wants-to-sell-100-million-of-palantir-stock-as-it-slides/?.tsrc=rss",
+        "ts": 1795267060,
+        "when": "Nov 21, 01:17 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210003046.html?.tsrc=rss",
@@ -7193,51 +7233,6 @@ window.DASH = {
         "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-palantir-pltr-110311541.html?.tsrc=rss",
         "ts": 1795086191,
         "when": "Nov 19, 11:03 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir just posted a record quarter—so why did the stock sink?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-posted-record-quarter-092745487.html?.tsrc=rss",
-        "ts": 1795080465,
-        "when": "Nov 19, 09:27 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "UiPath vs. Palantir Technologies: Comparing Modest Revenue Growth vs. Rapid Expansion",
-        "link": "https://www.fool.com/coverage/charts/2026/11/18/uipath-vs-palantir-technologies-comparing-modest-revenue-growth-vs-rapid-expansion/?.tsrc=rss",
-        "ts": 1795049118,
-        "when": "Nov 19, 12:45 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Where Will Palantir Stock Be in 1 Year?",
-        "link": "https://www.fool.com/investing/2026/11/18/where-will-palantir-stock-be-in-1-year/?.tsrc=rss",
-        "ts": 1795039142,
-        "when": "Nov 18, 09:59 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
