@@ -144,7 +144,7 @@ window.DASH = {
       },
       "F2": {
         "prev_score": 3.5,
-        "score": 3.5,
+        "score": 3.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -164,8 +164,8 @@ window.DASH = {
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 1.7,
-        "score": 1.6,
+        "prev_score": 1.6,
+        "score": 2.0,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -180,9 +180,9 @@ window.DASH = {
       "F7": {
         "prev_score": 4.3,
         "score": 4.3,
-        "days_above": 3,
+        "days_above": 4,
         "confirmed": true,
-        "last_above_date": "2026-11-22"
+        "last_above_date": "2026-11-23"
       },
       "F8": {
         "prev_score": 3.4,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1795333728,
+    "asof_ts": 1795423071,
     "refresh_interval": 1440
   },
   "asof": "2026-11-20",
@@ -3292,7 +3292,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3328,9 +3328,39 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 3.8,
+      "level": 0.442,
+      "velocity": {
+        "label": "5d velocity",
+        "value": 0.0045,
+        "pct": 0.827
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.442
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-11-23",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F3",
@@ -3363,37 +3393,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 3.5,
-      "level": 0.442,
-      "velocity": {
-        "label": "5d velocity",
-        "value": 0.0011,
-        "pct": 0.694
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.442
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3426,7 +3426,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3460,7 +3460,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3491,7 +3491,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3499,18 +3499,18 @@ window.DASH = {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 1.6,
-      "level": 0.131,
+      "score": 2.0,
+      "level": 0.205,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0582,
-        "pct": 0.173
+        "value": -0.0339,
+        "pct": 0.278
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.173
+          "value": 0.278
         },
         {
           "label": "Gold 1d momentum",
@@ -3527,9 +3527,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-22",
+      "asof": "2026-11-23",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
     }
   ],
   "fear_greed": {
@@ -6756,8 +6756,23 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-11-22 07:48:48",
+    "asof": "2026-11-23 08:37:51",
     "big_stories": [
+      {
+        "title": "Palantir Technologies (PLTR) Co Hosts Sovereign AI Defense Summit",
+        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-co-hosts-210650181.html?.tsrc=rss",
+        "ts": 1795381610,
+        "when": "Nov 22, 09:06 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "T-Bills Are Beating the Nasdaq, S&P 500 and Dow This Year",
         "link": "https://247wallst.com/investing/2026/11/21/t-bills-are-beating-the-nasdaq-sp-500-and-dow-this-year/?.tsrc=rss",
@@ -6767,21 +6782,6 @@ window.DASH = {
         "industry": "Equities",
         "theory": [],
         "sent": "negative"
-      },
-      {
-        "title": "Palantir Just Dropped 25% in a Month. Is It Time to Sell, or Load Up?",
-        "link": "https://www.tikr.com/blog/palantir-just-dropped-25-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261121-gwq24w5f&.tsrc=rss",
-        "ts": 1795270955,
-        "when": "Nov 21, 02:22 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
       },
       {
         "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
@@ -6826,6 +6826,66 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Palantir Technologies (PLTR) Co Hosts Sovereign AI Defense Summit",
+        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-co-hosts-210650181.html?.tsrc=rss",
+        "ts": 1795381610,
+        "when": "Nov 22, 09:06 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir Stock Could Finish 2026 Lower. Its Only 2 Losing Years Ended Very Differently.",
+        "link": "https://www.fool.com/investing/2026/11/22/palantir-stock-could-finish-2026-lower-its-only-2-losing-years-ended-very-differently/?.tsrc=rss",
+        "ts": 1795373822,
+        "when": "Nov 22, 06:57 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "UiPath vs. Palantir Technologies: Which AI Automation Platform Makes a Better Stock Buy for 2027?",
+        "link": "https://www.fool.com/coverage/better-buy/2026/11/22/uipath-vs-palantir-technologies-which-ai-automation-platform-makes-a-better-stock-buy-for-2027/?.tsrc=rss",
+        "ts": 1795372382,
+        "when": "Nov 22, 06:33 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Stanley Druckenmiller and 16 Other Big Funds Bought Palantir Last Quarter, While 6 Sold. Who’s Right?",
+        "link": "https://www.tikr.com/blog/stanley-druckenmiller-and-16-other-big-funds-bought-palantir-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261122-8gjfqxv4&.tsrc=rss",
+        "ts": 1795345598,
+        "when": "Nov 22, 11:06 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "T-Bills Are Beating the Nasdaq, S&P 500 and Dow This Year",
         "link": "https://247wallst.com/investing/2026/11/21/t-bills-are-beating-the-nasdaq-sp-500-and-dow-this-year/?.tsrc=rss",
@@ -7175,21 +7235,6 @@ window.DASH = {
         "sent": "negative"
       },
       {
-        "title": "OLIGO Security Achieves FedRAMP® Class D (High) Certification Through Palantir’s FedStart Program",
-        "link": "https://finance.yahoo.com/technology/ai/articles/oligo-security-achieves-fedramp-class-150000479.html?.tsrc=rss",
-        "ts": 1795100400,
-        "when": "Nov 19, 03:00 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "Marriott International Stock: Analyst Estimates & Ratings",
         "link": "https://www.barchart.com/story/news/8913471/marriott-international-stock-analyst-estimates-ratings?.tsrc=rss",
         "ts": 1795090431,
@@ -7198,48 +7243,6 @@ window.DASH = {
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "iShares Expanded Tech-Software (IGV) Sells $17.3 Million More Microsoft on Nov. 17",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-expanded-tech-software-igv-110546407.html?.tsrc=rss",
-        "ts": 1795086346,
-        "when": "Nov 19, 11:05 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "What State Street Consumer Discretionary SPDR (XLY) Sold: Amazon Leads on Nov. 17",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/state-street-consumer-discretionary-spdr-110530754.html?.tsrc=rss",
-        "ts": 1795086330,
-        "when": "Nov 19, 11:05 AM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "ETFs Are Net Sellers of Palantir (PLTR) on Nov. 17",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-palantir-pltr-110311541.html?.tsrc=rss",
-        "ts": 1795086191,
-        "when": "Nov 19, 11:03 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
         ],
         "sent": "neutral"
       }
