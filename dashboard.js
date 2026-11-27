@@ -150,28 +150,28 @@ window.DASH = {
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 3.4,
+        "prev_score": 3.9,
         "score": 3.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 2.1,
+        "prev_score": 2.0,
         "score": 2.0,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 2.3,
-        "score": 3.1,
+        "prev_score": 3.1,
+        "score": 3.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.5,
+        "prev_score": 3.1,
         "score": 3.1,
         "days_above": 0,
         "confirmed": false,
@@ -180,12 +180,12 @@ window.DASH = {
       "F7": {
         "prev_score": 4.2,
         "score": 4.2,
-        "days_above": 7,
+        "days_above": 8,
         "confirmed": true,
-        "last_above_date": "2026-11-26"
+        "last_above_date": "2026-11-27"
       },
       "F8": {
-        "prev_score": 3.0,
+        "prev_score": 3.1,
         "score": 3.1,
         "days_above": 0,
         "confirmed": false,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1795684328,
+    "asof_ts": 1795771703,
     "refresh_interval": 1440
   },
   "asof": "2026-11-20",
@@ -3292,7 +3292,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3327,9 +3327,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F1",
@@ -3363,37 +3363,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 3.3,
-      "level": 0.281,
-      "velocity": {
-        "label": "5d velocity",
-        "value": 0.0013,
-        "pct": 0.71
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.281
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3401,18 +3371,18 @@ window.DASH = {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 3.1,
-      "level": 0.546,
+      "score": 3.6,
+      "level": 0.656,
       "velocity": {
         "label": "5d velocity",
-        "value": 0.0023,
-        "pct": 0.502
+        "value": 0.0293,
+        "pct": 0.659
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.502
+          "value": 0.659
         },
         {
           "label": "Gold 1d momentum",
@@ -3429,9 +3399,39 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
       "trend_dir": "rising"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 3.3,
+      "level": 0.281,
+      "velocity": {
+        "label": "5d velocity",
+        "value": 0.0014,
+        "pct": 0.718
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.281
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-11-27",
+      "degraded": false,
+      "trend_dir": "flat"
     },
     {
       "id": "F6",
@@ -3462,9 +3462,9 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F8",
@@ -3496,7 +3496,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3527,13 +3527,13 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-26",
+      "asof": "2026-11-27",
       "degraded": false,
       "trend_dir": "flat"
     }
   ],
   "fear_greed": {
-    "index": 15,
+    "index": 18,
     "label": "Extreme Fear"
   },
   "complacency": {
@@ -6798,7 +6798,7 @@ window.DASH = {
     },
     "mode": "execute",
     "gauge": {
-      "index": 15,
+      "index": 18,
       "label": "Extreme Fear"
     },
     "calibration": {
@@ -6816,13 +6816,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-11-26 09:12:08",
+    "asof": "2026-11-27 09:28:24",
     "big_stories": [
       {
-        "title": "Michael Burry Says His Portfolio Was Discussed 'About the Time the Market Reversed Off Its Lows': He Is 'Temporarily Almost Entirely Long'",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-portfolio-discussed-025825540.html?.tsrc=rss",
-        "ts": 1795661905,
-        "when": "Nov 26, 02:58 AM",
+        "title": "A Palantir Co-Founder Bought $122 Million of the Stock on Nov. 20. Here's What I Think of Palantir Stock Now.",
+        "link": "https://www.fool.com/investing/2026/11/27/a-palantir-co-founder-bought-usd122-million-of-the-stock-on-nov-20-here-s-what-i-think-of-palantir-stock-now/?.tsrc=rss",
+        "ts": 1795770422,
+        "when": "Nov 27, 09:07 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -6831,19 +6831,29 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "negative"
+        "sent": "neutral"
       },
       {
-        "title": "Sector Update: Consumer Stocks Higher Late Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-205354613.html?.tsrc=rss",
-        "ts": 1795640034,
-        "when": "Nov 25, 08:53 PM",
+        "title": "The Portfolio Blueprint for $11,100 a Month in Dividend Income Without Selling a Single Share",
+        "link": "https://247wallst.com/personal-finance/2026/11/26/the-portfolio-blueprint-for-11100-a-month-in-dividend-income-without-selling-a-single-share/?.tsrc=rss",
+        "ts": 1795708910,
+        "when": "Nov 26, 04:01 PM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
+      },
+      {
+        "title": "Do Wall Street Analysts Like Williams-Sonoma Stock?",
+        "link": "https://www.barchart.com/story/news/9018147/do-wall-street-analysts-like-williams-sonoma-stock?.tsrc=rss",
+        "ts": 1795697181,
+        "when": "Nov 26, 12:46 PM",
         "ticker": "XLY",
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
         ],
-        "sent": "neutral"
+        "sent": "positive"
       },
       {
         "title": "A Defensive Investing Playbook for Today’s Volatile Market",
@@ -6861,16 +6871,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Short-Term Bond Funds vs. Dividend Stocks: Which Income Holds Up Better for Retirees?",
-        "link": "https://247wallst.com/investing/2026/11/24/short-term-bond-funds-vs-dividend-stocks-which-income-holds-up-better-for-retirees/?.tsrc=rss",
-        "ts": 1795546580,
-        "when": "Nov 24, 06:56 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "positive"
-      },
-      {
         "title": "Japan's Solid Export Growth Puts These ETFs in the Limelight",
         "link": "https://finance.yahoo.com/markets/stocks/articles/japans-solid-export-growth-puts-140700601.html?.tsrc=rss",
         "ts": 1795183620,
@@ -6886,6 +6886,170 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "A Palantir Co-Founder Bought $122 Million of the Stock on Nov. 20. Here's What I Think of Palantir Stock Now.",
+        "link": "https://www.fool.com/investing/2026/11/27/a-palantir-co-founder-bought-usd122-million-of-the-stock-on-nov-20-here-s-what-i-think-of-palantir-stock-now/?.tsrc=rss",
+        "ts": 1795770422,
+        "when": "Nov 27, 09:07 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Stocks Rise 1.5% After Peter Thiel Discloses a $122 Million Share Purchase",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stocks-rise-1-5-183642789.html?.tsrc=rss",
+        "ts": 1795718202,
+        "when": "Nov 26, 06:36 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir Closed 212 Deals Worth at Least $1 Million. Here’s What That Means for Its Growth",
+        "link": "https://247wallst.com/investing/2026/11/26/palantir-closed-212-deals-worth-at-least-1-million-heres-what-that-means-for-its-growth/?.tsrc=rss",
+        "ts": 1795709007,
+        "when": "Nov 26, 04:03 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "The Portfolio Blueprint for $11,100 a Month in Dividend Income Without Selling a Single Share",
+        "link": "https://247wallst.com/personal-finance/2026/11/26/the-portfolio-blueprint-for-11100-a-month-in-dividend-income-without-selling-a-single-share/?.tsrc=rss",
+        "ts": 1795708910,
+        "when": "Nov 26, 04:01 PM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
+      },
+      {
+        "title": "Michael Burry exits Nasdaq-100 short",
+        "link": "https://www.proactiveinvestors.com/companies/news/1102534/michael-burry-exits-nasdaq-100-short-1102534.html?.tsrc=rss",
+        "ts": 1795704420,
+        "when": "Nov 26, 02:47 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Should You Tap Ultra-Short-Term Treasury Bond ETFs?",
+        "link": "https://finance.yahoo.com/economy/policy/articles/tap-ultra-short-term-treasury-134300659.html?.tsrc=rss",
+        "ts": 1795700580,
+        "when": "Nov 26, 01:43 PM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
+      },
+      {
+        "title": "Do Wall Street Analysts Like Williams-Sonoma Stock?",
+        "link": "https://www.barchart.com/story/news/9018147/do-wall-street-analysts-like-williams-sonoma-stock?.tsrc=rss",
+        "ts": 1795697181,
+        "when": "Nov 26, 12:46 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-turns-bullish-exits-113036657.html?.tsrc=rss",
+        "ts": 1795692636,
+        "when": "Nov 26, 11:30 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Michael Burry flips mostly long as tech stocks slide",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-flips-mostly-long-112229765.html?.tsrc=rss",
+        "ts": 1795692149,
+        "when": "Nov 26, 11:22 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir (PLTR) Sees $45.5 Million in Net ETF Buying on Nov. 24",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-sees-45-5-110110910.html?.tsrc=rss",
+        "ts": 1795690870,
+        "when": "Nov 26, 11:01 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Are Wall Street Analysts Bullish on Packaging Corporation of America Stock?",
+        "link": "https://www.barchart.com/story/news/9016687/are-wall-street-analysts-bullish-on-packaging-corporation-of-america-stock?.tsrc=rss",
+        "ts": 1795690359,
+        "when": "Nov 26, 10:52 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Is Down 22% From Its October High. Dan Ives Puts It Among the Sell-Off’s “Clear Areas of Safety”",
+        "link": "https://www.tikr.com/blog/palantir-is-down-22-from-its-october-high-dan-ives-puts-it-among-the-sell-offs-clear-areas-of-safety?ref=yahoofinance&tlnk=yf-261126-xw5cpjr4&.tsrc=rss",
+        "ts": 1795681576,
+        "when": "Nov 26, 08:26 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Michael Burry Says His Portfolio Was Discussed 'About the Time the Market Reversed Off Its Lows': He Is 'Temporarily Almost Entirely Long'",
         "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-portfolio-discussed-025825540.html?.tsrc=rss",
@@ -7115,36 +7279,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Palantir’s CEO Alex Karp Sold $75 Million. Co-Founder Peter Thiel Bought $122 Million",
-        "link": "https://247wallst.com/investing/2026/11/25/palantirs-ceo-alex-karp-sold-75-million-co-founder-peter-thiel-bought-122-million/?.tsrc=rss",
-        "ts": 1795614827,
-        "when": "Nov 25, 01:53 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Cathie Wood Buys $61.6 Million in Anthropic, Sells $21 Million in Meta and Palantir",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-61-6-123632406.html?.tsrc=rss",
-        "ts": 1795610192,
-        "when": "Nov 25, 12:36 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Are Wall Street Analysts Bullish on Ulta Beauty Stock?",
         "link": "https://www.barchart.com/story/news/9001265/are-wall-street-analysts-bullish-on-ulta-beauty-stock?.tsrc=rss",
         "ts": 1795609557,
@@ -7170,137 +7304,6 @@ window.DASH = {
           "T21"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "iShares Expanded Tech-Software (IGV) Buys $15 Million More Palo Alto on Nov. 23",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-expanded-tech-software-igv-110551099.html?.tsrc=rss",
-        "ts": 1795604751,
-        "when": "Nov 25, 11:05 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "ETFs Are Net Sellers of Palantir (PLTR) on Monday",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-palantir-pltr-110251086.html?.tsrc=rss",
-        "ts": 1795604571,
-        "when": "Nov 25, 11:02 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Can Palantir Technologies (PLTR) Justify Its Price Through Cash Flow?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-justify-price-070848763.html?.tsrc=rss",
-        "ts": 1795590528,
-        "when": "Nov 25, 07:08 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Where Will Palantir Stock Be at the End of 2030?",
-        "link": "https://www.fool.com/investing/2026/11/25/where-will-palantir-stock-be-at-the-end-of-2030/?.tsrc=rss",
-        "ts": 1795589222,
-        "when": "Nov 25, 06:47 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Anthropic falls below IPO price as Nvidia gives back gains",
-        "link": "https://finance.yahoo.com/video/anthropic-falls-below-ipo-price-as-nvidia-gives-back-gains-214558309.html?.tsrc=rss",
-        "ts": 1795556758,
-        "when": "Nov 24, 09:45 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-204825132.html?.tsrc=rss",
-        "ts": 1795553305,
-        "when": "Nov 24, 08:48 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Short-Term Bond Funds vs. Dividend Stocks: Which Income Holds Up Better for Retirees?",
-        "link": "https://247wallst.com/investing/2026/11/24/short-term-bond-funds-vs-dividend-stocks-which-income-holds-up-better-for-retirees/?.tsrc=rss",
-        "ts": 1795546580,
-        "when": "Nov 24, 06:56 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "positive"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Rise Tuesday Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-tuesday-183753571.html?.tsrc=rss",
-        "ts": 1795545473,
-        "when": "Nov 24, 06:37 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205006028.html?.tsrc=rss",
-        "ts": 1795467006,
-        "when": "Nov 23, 08:50 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "The Fed Isn’t Cutting. These 2 T-Bill ETFs Pay 3.7% With Almost Zero Rate Risk",
-        "link": "https://247wallst.com/investing/etf/2026/11/23/the-fed-isnt-cutting-these-2-t-bill-etfs-pay-3-7-with-almost-zero-rate-risk/?.tsrc=rss",
-        "ts": 1795456845,
-        "when": "Nov 23, 06:00 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "negative"
       }
     ]
   },
