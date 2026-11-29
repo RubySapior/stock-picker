@@ -143,49 +143,49 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 3.3,
+        "prev_score": 2.3,
         "score": 2.3,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 3.9,
+        "prev_score": 2.9,
         "score": 2.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 2.0,
+        "prev_score": 2.3,
         "score": 2.3,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 3.6,
+        "prev_score": 3.1,
         "score": 3.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.1,
+        "prev_score": 3.8,
         "score": 3.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F7": {
-        "prev_score": 4.2,
+        "prev_score": 4.1,
         "score": 4.1,
-        "days_above": 9,
+        "days_above": 10,
         "confirmed": true,
-        "last_above_date": "2026-11-28"
+        "last_above_date": "2026-11-29"
       },
       "F8": {
-        "prev_score": 3.1,
+        "prev_score": 2.9,
         "score": 2.9,
         "days_above": 0,
         "confirmed": false,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1795855323,
+    "asof_ts": 1795940476,
     "refresh_interval": 1440
   },
   "asof": "2026-11-20",
@@ -3292,7 +3292,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3328,7 +3328,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3361,9 +3361,9 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F5",
@@ -3397,9 +3397,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F3",
@@ -3432,9 +3432,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F8",
@@ -3466,9 +3466,9 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F2",
@@ -3496,9 +3496,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F4",
@@ -3527,9 +3527,9 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-28",
+      "asof": "2026-11-29",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     }
   ],
   "fear_greed": {
@@ -6836,13 +6836,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-11-28 08:42:04",
+    "asof": "2026-11-29 08:21:16",
     "big_stories": [
       {
-        "title": "Michael Burry still sees 2 stocks worth betting against",
-        "link": "https://www.thestreet.com/investing/michael-burry-palantir-metlife-puts?.tsrc=rss",
-        "ts": 1795838820,
-        "when": "Nov 28, 04:07 AM",
+        "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
+        "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
+        "ts": 1795881302,
+        "when": "Nov 28, 03:55 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -6851,7 +6851,7 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "positive"
+        "sent": "neutral"
       },
       {
         "title": "Sector Update: Consumer Stocks Advance Friday Afternoon",
@@ -6906,6 +6906,36 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
+        "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
+        "ts": 1795881302,
+        "when": "Nov 28, 03:55 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+        "link": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+        "ts": 1795877042,
+        "when": "Nov 28, 02:44 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "Michael Burry still sees 2 stocks worth betting against",
         "link": "https://www.thestreet.com/investing/michael-burry-palantir-metlife-puts?.tsrc=rss",
@@ -6965,6 +6995,21 @@ window.DASH = {
           "T14"
         ],
         "sent": "negative"
+      },
+      {
+        "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
+        "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?.tsrc=rss",
+        "ts": 1795810560,
+        "when": "Nov 27, 08:16 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
       },
       {
         "title": "Should You Pick Palantir Over Its Big Tech Rivals?",
@@ -7173,51 +7218,6 @@ window.DASH = {
         "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-jumps-could-land-143921179.html?.tsrc=rss",
         "ts": 1795790361,
         "when": "Nov 27, 02:39 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir’s 17% Month Long Downturn: An Entry Opportunity According to This Wall Street Desk That Sees 67% Gains Ahead",
-        "link": "https://247wallst.com/investing/2026/11/27/palantirs-17-month-long-downturn-an-entry-opportunity-according-to-this-wall-street-desk-that-sees-67-gains-ahead/?.tsrc=rss",
-        "ts": 1795787131,
-        "when": "Nov 27, 01:45 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Analysts Raise Palantir's Revenue, FCF and Stock Price Targets - Is PLTR Too Cheap?",
-        "link": "https://www.barchart.com/story/news/9031846/analysts-raise-palantir-technologies-revenue-fcf-and-stock-price-targets-is-pltr-too-cheap?.tsrc=rss",
-        "ts": 1795784404,
-        "when": "Nov 27, 01:00 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Nears AI Defense Deal With Poland's Defense Ministry",
-        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-nears-ai-defense-deal-113217461.html?.tsrc=rss",
-        "ts": 1795779137,
-        "when": "Nov 27, 11:32 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
