@@ -144,7 +144,7 @@ window.DASH = {
       },
       "F2": {
         "prev_score": 2.3,
-        "score": 2.3,
+        "score": 2.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -180,9 +180,9 @@ window.DASH = {
       "F7": {
         "prev_score": 4.1,
         "score": 4.1,
-        "days_above": 10,
+        "days_above": 11,
         "confirmed": true,
-        "last_above_date": "2026-11-29"
+        "last_above_date": "2026-11-30"
       },
       "F8": {
         "prev_score": 2.9,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1795940476,
+    "asof_ts": 1796031025,
     "refresh_interval": 1440
   },
   "asof": "2026-11-20",
@@ -3292,7 +3292,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3328,7 +3328,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3361,7 +3361,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3370,17 +3370,17 @@ window.DASH = {
       "name": "War / energy shock",
       "type": "episodic",
       "score": 3.1,
-      "level": 0.611,
+      "level": 0.614,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0016,
-        "pct": 0.482
+        "value": -0.0011,
+        "pct": 0.486
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.482
+          "value": 0.486
         },
         {
           "label": "Gold 1d momentum",
@@ -3397,7 +3397,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3432,7 +3432,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3466,37 +3466,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 2.3,
-      "level": 0.196,
-      "velocity": {
-        "label": "5d velocity",
-        "value": -0.0037,
-        "pct": 0.392
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.196
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3527,9 +3497,39 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 2.1,
+      "level": 0.196,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.005,
+        "pct": 0.31
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.196
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-11-30",
+      "degraded": false,
+      "trend_dir": "falling"
     }
   ],
   "fear_greed": {
@@ -6836,13 +6836,25 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-11-29 08:21:16",
+    "asof": "2026-11-30 09:30:26",
     "big_stories": [
       {
-        "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
-        "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
-        "ts": 1795881302,
-        "when": "Nov 28, 03:55 PM",
+        "title": "Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag",
+        "link": "https://stocktwits.com/news-articles/markets/equity/consumer-et-fs-wrapped-up-a-green-week-as-anf-kss-dks-lead-gains-urbn-bj-mtn-lag/cNR4etSR9FB?.tsrc=rss",
+        "ts": 1796028281,
+        "when": "Nov 30, 08:44 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "3 AI Stocks With Revenue Growth Over 32%",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051143728.html?.tsrc=rss",
+        "ts": 1796015503,
+        "when": "Nov 30, 05:11 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -6851,19 +6863,7 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Advance Friday Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-friday-171212418.html?.tsrc=rss",
-        "ts": 1795799532,
-        "when": "Nov 27, 05:12 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
+        "sent": "positive"
       },
       {
         "title": "ETFs That Are Poised to Benefit From New Tariff Proposals",
@@ -6906,6 +6906,78 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag",
+        "link": "https://stocktwits.com/news-articles/markets/equity/consumer-et-fs-wrapped-up-a-green-week-as-anf-kss-dks-lead-gains-urbn-bj-mtn-lag/cNR4etSR9FB?.tsrc=rss",
+        "ts": 1796028281,
+        "when": "Nov 30, 08:44 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "3 AI Stocks With Revenue Growth Over 32%",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051143728.html?.tsrc=rss",
+        "ts": 1796015503,
+        "when": "Nov 30, 05:11 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+        "link": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/?.tsrc=rss",
+        "ts": 1796003702,
+        "when": "Nov 30, 01:55 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+        "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
+        "ts": 1796003282,
+        "when": "Nov 30, 01:48 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+        "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/?.tsrc=rss",
+        "ts": 1795977172,
+        "when": "Nov 29, 06:32 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
         "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
@@ -7147,21 +7219,6 @@ window.DASH = {
         "sent": "positive"
       },
       {
-        "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-friday-172702126.html?.tsrc=rss",
-        "ts": 1795800422,
-        "when": "Nov 27, 05:27 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "Sector Update: Consumer Stocks Advance Friday Afternoon",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-friday-171212418.html?.tsrc=rss",
         "ts": 1795799532,
@@ -7174,36 +7231,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-arm-ai-tech-165200990.html?.tsrc=rss",
-        "ts": 1795798320,
-        "when": "Nov 27, 04:52 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Why Palantir Popped on Friday",
-        "link": "https://www.fool.com/investing/2026/11/27/why-palantir-popped-on-friday/?.tsrc=rss",
-        "ts": 1795797091,
-        "when": "Nov 27, 04:31 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "ETFs That Are Poised to Benefit From New Tariff Proposals",
         "link": "https://finance.yahoo.com/economy/policy/articles/etfs-poised-benefit-tariff-proposals-153200348.html?.tsrc=rss",
         "ts": 1795793520,
@@ -7211,21 +7238,6 @@ window.DASH = {
         "ticker": "SGOV",
         "industry": "Equities",
         "theory": [],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir Stock Jumps. It Could Land a Major Poland Defense Deal",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-jumps-could-land-143921179.html?.tsrc=rss",
-        "ts": 1795790361,
-        "when": "Nov 27, 02:39 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
         "sent": "positive"
       },
       {
@@ -7307,18 +7319,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "Chart of the Day: Frontdoor’s Breakout Signals More Gains Ahead",
-        "link": "https://finance.yahoo.com/m/86ccbac5-c441-35f3-98e0-e05db3e0398e/chart-of-the-day%3A-frontdoor%E2%80%99s.html?.tsrc=rss",
-        "ts": 1795620660,
-        "when": "Nov 25, 03:31 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "positive"
       }
     ]
   },
