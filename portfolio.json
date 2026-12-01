@@ -136,56 +136,56 @@
     "fear_state": {
       "F1": {
         "prev_score": 3.8,
-        "score": 3.8,
+        "score": 3.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 2.3,
-        "score": 2.1,
+        "prev_score": 2.1,
+        "score": 1.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
         "prev_score": 2.9,
-        "score": 2.9,
+        "score": 2.3,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
         "prev_score": 2.3,
-        "score": 2.3,
+        "score": 2.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
         "prev_score": 3.1,
-        "score": 3.1,
-        "days_above": 0,
+        "score": 4.0,
+        "days_above": 1,
         "confirmed": false,
-        "last_above_date": null
+        "last_above_date": "2026-12-01"
       },
       "F6": {
         "prev_score": 3.8,
-        "score": 3.8,
+        "score": 4.2,
+        "days_above": 1,
+        "confirmed": false,
+        "last_above_date": "2026-12-01"
+      },
+      "F7": {
+        "prev_score": 4.1,
+        "score": 1.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
-      "F7": {
-        "prev_score": 4.1,
-        "score": 4.1,
-        "days_above": 11,
-        "confirmed": true,
-        "last_above_date": "2026-11-30"
-      },
       "F8": {
         "prev_score": 2.9,
-        "score": 2.9,
+        "score": 2.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -634,7 +634,7 @@
     }
   },
   "account": {
-    "cash": 25.0,
+    "cash": 0.0,
     "realized_pnl": -9659.48,
     "history": [
       {
@@ -2406,6 +2406,24 @@
           "DBMF": 31.39,
           "SGOV": 100.635
         }
+      },
+      {
+        "date": "2026-12-01",
+        "total_value": 90329.63,
+        "cash": 0.0,
+        "invested_value": 90329.63,
+        "day_change": 821.91,
+        "prices": {
+          "PLTR": 179.675,
+          "XLY": 120.84,
+          "EZU": 64.04,
+          "ZROZ": 57.095,
+          "FXY": 57.12,
+          "QFLR": 33.77,
+          "DBMF": 32.165,
+          "SGOV": 100.416,
+          "DRAM": 42.125
+        }
       }
     ],
     "dividends": 201.13
@@ -3280,6 +3298,18 @@
       "buy_price": 100.635,
       "shares": 207.7225,
       "realized_pnl": 0
+    },
+    {
+      "date": "2026-12-01",
+      "ts": "17:02:45",
+      "ticker": "DRAM",
+      "name": "Roundhill Memory ETF (HBM / Memory)",
+      "reason": "re_entry",
+      "note": "re-affirmed (DRAM reclaimed 37.2, 2 close(s))",
+      "price": 42.125,
+      "buy_price": 42.125,
+      "shares": 125.1855,
+      "realized_pnl": 0
     }
   ],
   "orders": [
@@ -3607,7 +3637,8 @@
         "reclaim_ticker": "DRAM",
         "reclaim_level": 37.2,
         "reentry_amount": 5273.44,
-        "realized_pnl": -2226.56
+        "realized_pnl": -2226.56,
+        "reentry_resolved": true
       }
     },
     {
@@ -3985,8 +4016,8 @@
       "theory_ids": [],
       "buy_date": "2026-08-11",
       "buy_price": 100.505,
-      "shares": 659.247913,
-      "cost": 66302.19,
+      "shares": 606.980944,
+      "cost": 61049.1,
       "take_profit_pct": 0.0,
       "stop_loss_pct": -0.1,
       "status": "open",
@@ -4025,6 +4056,27 @@
         "reentry_amount": 4201.15,
         "realized_pnl": -1737.62
       }
+    },
+    {
+      "ticker": "DRAM",
+      "name": "Roundhill Memory ETF (HBM / Memory)",
+      "sleeve": "Tech/AI Growth",
+      "buy_date": "2026-12-01",
+      "buy_price": 42.125,
+      "shares": 125.185519,
+      "cost": 5273.44,
+      "take_profit_pct": 0.5,
+      "stop_loss_pct": -0.25,
+      "underlying": null,
+      "underlying_stop_pct": null,
+      "underlying_buy_price": null,
+      "theory_ids": [
+        "T2",
+        "T1"
+      ],
+      "status": "open",
+      "thesis": "B-TIER CONVICTION (T2). Memory/high-bandwidth-DRAM is the single most supply-constrained link in the AI stack - Micron fully booked, record revenue. Concentrated and volatile, but the bottleneck thesis is concrete, not hopium. V5: boosted +1k. [RE-ENTRY on 2026-12-01: theory re-affirmed after DRAM reclaimed 37.2]",
+      "entry_note": "Vol-halt re-entry: index reclaim confirmed the test continues."
     }
   ],
   "theories": [
@@ -4053,9 +4105,9 @@
       "prediction": "DRAM ETF outperforms SMH over the next 6 months.",
       "tier": "B",
       "tier_reason": "Bottleneck is concrete (full bookings) but DRAM already ran hard - some mean-reversion risk.",
-      "status": "paused",
+      "status": "pending",
       "created": "2026-08-10",
-      "last_updated": "2026-11-06",
+      "last_updated": "2026-12-01",
       "evidence": [
         "2026-08-10: Micron capacity fully booked; DRAM +161.5% since Apr 2026, $23B AUM.",
         "2026-08-14: AI verdict AFFIRM (conf 75) - Memory pricing recovery and high-bandwidth memory supply tightness sustain DRAM relative strength over broad semi baskets.",
@@ -4064,7 +4116,8 @@
         "2026-08-21: AI verdict AFFIRM (conf 75) - Memory pricing cycle and high-bandwidth memory demand continue outperforming general semi index.",
         "2026-09-11: AI verdict AFFIRM (conf 75) - High-bandwidth memory pricing and disciplined industry supply support DRAM outperformance relative to broad semis.",
         "2026-09-11: AI verdict AFFIRM (conf 75) - High-bandwidth memory tightness and sustained pricing power favor DRAM relative to broad semiconductors.",
-        "2026-11-06: PAUSED - DRAM stopped (backstop). Test suspended pending re-validation, not failed."
+        "2026-11-06: PAUSED - DRAM stopped (backstop). Test suspended pending re-validation, not failed.",
+        "2026-12-01: RE-AFFIRMED - DRAM reclaimed DRAM >= 37.2 for 2 session(s); position re-entered, test continues."
       ],
       "paused_date": "2026-11-06",
       "pause_reason": "backstop",
