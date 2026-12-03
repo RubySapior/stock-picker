@@ -149,32 +149,32 @@
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 2.3,
-        "score": 2.2,
+        "prev_score": 2.2,
+        "score": 2.3,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
         "prev_score": 2.1,
-        "score": 2.1,
+        "score": 1.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 4.0,
-        "score": 4.1,
-        "days_above": 2,
-        "confirmed": true,
-        "last_above_date": "2026-12-02"
+        "prev_score": 4.1,
+        "score": 3.4,
+        "days_above": 0,
+        "confirmed": false,
+        "last_above_date": null
       },
       "F6": {
-        "prev_score": 4.2,
-        "score": 4.3,
-        "days_above": 2,
+        "prev_score": 4.3,
+        "score": 3.9,
+        "days_above": 0,
         "confirmed": false,
-        "last_above_date": "2026-12-02"
+        "last_above_date": null
       },
       "F7": {
         "prev_score": 1.6,
@@ -184,7 +184,7 @@
         "last_above_date": null
       },
       "F8": {
-        "prev_score": 2.6,
+        "prev_score": 2.7,
         "score": 2.7,
         "days_above": 0,
         "confirmed": false,
@@ -2423,6 +2423,25 @@
           "DBMF": 32.165,
           "SGOV": 100.416,
           "DRAM": 42.125
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "total_value": 90539.49,
+        "cash": 0.0,
+        "invested_value": 90539.49,
+        "day_change": 209.86,
+        "prices": {
+          "PLTR": 183.1,
+          "XLY": 120.3,
+          "EZU": 64.46,
+          "ZROZ": 57.225,
+          "FXY": 57.04,
+          "QFLR": 33.545,
+          "DBMF": 32.025,
+          "SGOV": 100.435,
+          "DRAM": 43.55,
+          "NUKZ": 56.54
         }
       }
     ],
