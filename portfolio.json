@@ -143,38 +143,38 @@
       },
       "F2": {
         "prev_score": 1.6,
-        "score": 1.6,
+        "score": 1.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 2.2,
-        "score": 2.3,
+        "prev_score": 2.3,
+        "score": 2.2,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 2.1,
-        "score": 1.9,
+        "prev_score": 1.9,
+        "score": 2.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 4.1,
-        "score": 3.4,
+        "prev_score": 3.4,
+        "score": 3.2,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 4.3,
-        "score": 3.9,
-        "days_above": 0,
+        "prev_score": 3.9,
+        "score": 4.3,
+        "days_above": 1,
         "confirmed": false,
-        "last_above_date": null
+        "last_above_date": "2026-12-04"
       },
       "F7": {
         "prev_score": 1.6,
