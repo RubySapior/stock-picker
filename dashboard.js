@@ -137,56 +137,56 @@ window.DASH = {
     "fear_state": {
       "F1": {
         "prev_score": 3.6,
-        "score": 3.6,
+        "score": 3.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 1.6,
-        "score": 1.4,
+        "prev_score": 1.4,
+        "score": 1.5,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 2.3,
-        "score": 2.2,
+        "prev_score": 2.2,
+        "score": 2.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.9,
-        "score": 2.1,
+        "prev_score": 2.1,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 3.4,
-        "score": 3.2,
+        "prev_score": 3.2,
+        "score": 3.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.9,
-        "score": 4.3,
-        "days_above": 1,
+        "prev_score": 4.3,
+        "score": 3.5,
+        "days_above": 0,
         "confirmed": false,
-        "last_above_date": "2026-12-04"
+        "last_above_date": null
       },
       "F7": {
         "prev_score": 1.6,
-        "score": 1.6,
+        "score": 2.1,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F8": {
         "prev_score": 2.7,
-        "score": 2.7,
+        "score": 3.0,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1796348818,
+    "asof_ts": 1796460579,
     "refresh_interval": 1440
   },
   "asof": "2026-12-03",
@@ -864,8 +864,8 @@ window.DASH = {
       "underlying_stop_pct": -0.08,
       "underlying_buy_price": 720.87,
       "dynamic_stop_pct": -0.08,
-      "underlying_ema20": 697.1417105767614,
-      "underlying_atr14": 13.330612067838377,
+      "underlying_ema20": 694.5815584762214,
+      "underlying_atr14": 13.017704726879296,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -907,8 +907,8 @@ window.DASH = {
       "underlying_stop_pct": -0.09,
       "underlying_buy_price": 529.39,
       "dynamic_stop_pct": -0.09,
-      "underlying_ema20": 395.50322184976557,
-      "underlying_atr14": 37.070260774398086,
+      "underlying_ema20": 371.9169160312159,
+      "underlying_atr14": 34.84710431106855,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -1024,8 +1024,8 @@ window.DASH = {
       "underlying_stop_pct": -0.09,
       "underlying_buy_price": 511.06,
       "dynamic_stop_pct": -0.0921,
-      "underlying_ema20": 395.50322184976557,
-      "underlying_atr14": 37.070260774398086,
+      "underlying_ema20": 371.9169160312159,
+      "underlying_atr14": 34.84710431106855,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -3371,58 +3371,25 @@ window.DASH = {
   ],
   "fears": [
     {
-      "id": "F6",
-      "name": "Rates shock / duration liquidation",
-      "type": "structural",
-      "score": 4.3,
-      "level": 0.907,
-      "velocity": null,
-      "trend": {
-        "label": "50d trend",
-        "value": 0.0192,
-        "pct": 0.605
-      },
-      "signals": [
-        {
-          "label": "TLT/SHY (long-vs-short duration)",
-          "value": 0.912
-        },
-        {
-          "label": "10y yield level",
-          "value": 0.9
-        }
-      ],
-      "theory_ids": [
-        "T6"
-      ],
-      "hedge_ticks": [
-        "SGOV"
-      ],
-      "sizing": null,
-      "asof": "2026-12-04",
-      "degraded": false,
-      "trend_dir": "rising"
-    },
-    {
       "id": "F1",
       "name": "AI / tech concentration pop",
       "type": "structural",
-      "score": 3.6,
-      "level": 0.513,
+      "score": 3.8,
+      "level": 0.564,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.1363,
+        "value": 0.1552,
         "pct": 1.0
       },
       "signals": [
         {
           "label": "QQQ/RSP concentration ratio",
-          "value": 0.904
+          "value": 0.988
         },
         {
           "label": "QQQ drawdown from 52w high",
-          "value": 0.123
+          "value": 0.139
         }
       ],
       "theory_ids": [
@@ -3435,30 +3402,63 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
+    },
+    {
+      "id": "F6",
+      "name": "Rates shock / duration liquidation",
+      "type": "structural",
+      "score": 3.5,
+      "level": 0.874,
+      "velocity": null,
+      "trend": {
+        "label": "50d trend",
+        "value": -0.014,
+        "pct": 0.067
+      },
+      "signals": [
+        {
+          "label": "TLT/SHY (long-vs-short duration)",
+          "value": 0.869
+        },
+        {
+          "label": "10y yield level",
+          "value": 0.881
+        }
+      ],
+      "theory_ids": [
+        "T6"
+      ],
+      "hedge_ticks": [
+        "SGOV"
+      ],
+      "sizing": null,
+      "asof": "2026-12-05",
+      "degraded": false,
+      "trend_dir": "falling"
     },
     {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 3.2,
-      "level": 0.62,
+      "score": 3.1,
+      "level": 0.577,
       "velocity": {
         "label": "5d velocity",
-        "value": 0.0086,
-        "pct": 0.529
+        "value": 0.0008,
+        "pct": 0.49
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.529
+          "value": 0.49
         },
         {
           "label": "Gold 1d momentum",
-          "value": 0.83
+          "value": 0.78
         }
       ],
       "theory_ids": [
@@ -3471,30 +3471,30 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F8",
       "name": "Recession / growth freeze",
       "type": "structural",
-      "score": 2.7,
-      "level": 0.417,
+      "score": 3.0,
+      "level": 0.474,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.025,
-        "pct": 0.429
+        "value": 0.0409,
+        "pct": 0.581
       },
       "signals": [
         {
           "label": "XLY/XLP (cyclical vs staples)",
-          "value": 0.835
+          "value": 0.942
         },
         {
           "label": "SPY below 200d MA",
-          "value": 0.0
+          "value": 0.006
         }
       ],
       "theory_ids": [
@@ -3505,30 +3505,30 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
     },
     {
       "id": "F3",
       "name": "China / Taiwan escalation",
       "type": "episodic",
-      "score": 2.2,
-      "level": 0.261,
+      "score": 2.6,
+      "level": 0.423,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0143,
-        "pct": 0.306
+        "value": -0.008,
+        "pct": 0.384
       },
       "trend": null,
       "signals": [
         {
           "label": "Gold 3d momentum",
-          "value": 0.56
+          "value": 0.961
         },
         {
           "label": "HK equities drawdown",
-          "value": 0.062
+          "value": 0.065
         }
       ],
       "theory_ids": [
@@ -3540,26 +3540,56 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
+    },
+    {
+      "id": "F7",
+      "name": "Credit stress / HY spread",
+      "type": "episodic",
+      "score": 2.1,
+      "level": 0.35,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.0039,
+        "pct": 0.235
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "HYG/LQD (credit spread proxy)",
+          "value": 0.35
+        }
+      ],
+      "theory_ids": [
+        "T6"
+      ],
+      "hedge_ticks": [
+        "BTAL",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-05",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F4",
       "name": "Inflation resurgence",
       "type": "structural",
-      "score": 2.1,
-      "level": 0.365,
+      "score": 1.7,
+      "level": 0.25,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": -0.0113,
-        "pct": 0.029
+        "value": -0.0192,
+        "pct": 0.005
       },
       "signals": [
         {
           "label": "TIP/IEF (breakevens proxy)",
-          "value": 0.365
+          "value": 0.25
         }
       ],
       "theory_ids": [
@@ -3571,56 +3601,26 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "rising"
-    },
-    {
-      "id": "F7",
-      "name": "Credit stress / HY spread",
-      "type": "episodic",
-      "score": 1.6,
-      "level": 0.3,
-      "velocity": {
-        "label": "5d velocity",
-        "value": -0.0072,
-        "pct": 0.071
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "HYG/LQD (credit spread proxy)",
-          "value": 0.3
-        }
-      ],
-      "theory_ids": [
-        "T6"
-      ],
-      "hedge_ticks": [
-        "BTAL",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-04",
-      "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "falling"
     },
     {
       "id": "F2",
       "name": "Yen-carry unwind",
       "type": "episodic",
-      "score": 1.4,
-      "level": 0.115,
+      "score": 1.5,
+      "level": 0.123,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0107,
-        "pct": 0.11
+        "value": -0.0104,
+        "pct": 0.122
       },
       "trend": null,
       "signals": [
         {
           "label": "Yen strength (FXY level)",
-          "value": 0.115
+          "value": 0.123
         }
       ],
       "theory_ids": [
@@ -3631,51 +3631,53 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-05",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     }
   ],
   "fear_greed": {
-    "index": 47,
-    "label": "Neutral"
+    "index": 40,
+    "label": "Fear"
   },
   "complacency": {
-    "index": 0.076,
-    "valuation_stretch": 0.233,
-    "fear_term": 0.325,
-    "divergence": 0.157,
-    "fear_avg": 3.7,
-    "regime": "stress",
-    "note": "Stress regime - broad equity drawdown active. Hedges should be paying.",
+    "index": 0.138,
+    "valuation_stretch": 0.36,
+    "fear_term": 0.383,
+    "divergence": 0.222,
+    "fear_avg": 3.47,
+    "regime": "moderate",
+    "note": "Moderate stress - hedges have a job to do.",
     "pay_check": {
-      "fear_id": "F6",
-      "fear_name": "Rates shock / duration liquidation",
-      "score": 4.3,
+      "fear_id": "F1",
+      "fear_name": "AI / tech concentration pop",
+      "score": 3.8,
       "checks": [
         {
-          "ticker": "SGOV",
-          "ret_pct": -0.17,
+          "ticker": "QFLR",
+          "ret_pct": -0.21,
           "paying": false
+        },
+        {
+          "ticker": "VIXM",
+          "ret_pct": -6.38,
+          "paying": false
+        },
+        {
+          "ticker": "BTAL",
+          "ret_pct": -1.11,
+          "paying": false
+        },
+        {
+          "ticker": "ZROZ",
+          "ret_pct": 0.94,
+          "paying": true
         }
       ]
     }
   },
   "fear_sizing": null,
-  "hedge_harvest": {
-    "asof": "2026-12-04",
-    "items": [
-      {
-        "ticker": "DBMF",
-        "pct": 50,
-        "z": 2.62,
-        "reasons": [
-          "DBMF 2.6sigma above 50d mean",
-          "growth vol-halt ACTIVE (TQQQ halted) - redeploy at the bottom"
-        ]
-      }
-    ]
-  },
+  "hedge_harvest": null,
   "benchmark": {
     "label": "S&P 500 (SPY)",
     "start_value": 100000,
@@ -4003,6 +4005,14 @@ window.DASH = {
       {
         "date": "2026-12-02",
         "value": 95817.07
+      },
+      {
+        "date": "2026-12-03",
+        "value": 95858.57
+      },
+      {
+        "date": "2026-12-04",
+        "value": 94419.1
       }
     ],
     "aligned": [
@@ -4276,13 +4286,13 @@ window.DASH = {
       },
       {
         "date": "2026-12-03",
-        "value": 95817.07
+        "value": 95858.57
       }
     ],
     "summary": {
-      "total_return_pct": -4.18,
+      "total_return_pct": -5.58,
       "max_drawdown_pct": -11.46,
-      "sharpe_annualized": -0.66
+      "sharpe_annualized": -0.89
     }
   },
   "benchmarks": {
@@ -4613,6 +4623,14 @@ window.DASH = {
         {
           "date": "2026-12-02",
           "value": 95817.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 95858.57
+        },
+        {
+          "date": "2026-12-04",
+          "value": 94419.1
         }
       ],
       "aligned": [
@@ -4886,13 +4904,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-03",
-          "value": 95817.07
+          "value": 95858.57
         }
       ],
       "summary": {
-        "total_return_pct": -4.18,
+        "total_return_pct": -5.58,
         "max_drawdown_pct": -11.46,
-        "sharpe_annualized": -0.66
+        "sharpe_annualized": -0.89
       }
     },
     "QQQ": {
@@ -5222,6 +5240,14 @@ window.DASH = {
         {
           "date": "2026-12-02",
           "value": 92520.74
+        },
+        {
+          "date": "2026-12-03",
+          "value": 93340.05
+        },
+        {
+          "date": "2026-12-04",
+          "value": 90875.18
         }
       ],
       "aligned": [
@@ -5495,13 +5521,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-03",
-          "value": 92520.74
+          "value": 93340.05
         }
       ],
       "summary": {
-        "total_return_pct": -7.48,
+        "total_return_pct": -9.12,
         "max_drawdown_pct": -19.9,
-        "sharpe_annualized": -0.73
+        "sharpe_annualized": -0.9
       }
     },
     "TQQQ": {
@@ -5831,6 +5857,14 @@ window.DASH = {
         {
           "date": "2026-12-02",
           "value": 70963.49
+        },
+        {
+          "date": "2026-12-03",
+          "value": 72864.17
+        },
+        {
+          "date": "2026-12-04",
+          "value": 67053.5
         }
       ],
       "aligned": [
@@ -6104,13 +6138,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-03",
-          "value": 70963.49
+          "value": 72864.17
         }
       ],
       "summary": {
-        "total_return_pct": -29.04,
+        "total_return_pct": -32.95,
         "max_drawdown_pct": -51.1,
-        "sharpe_annualized": -0.91
+        "sharpe_annualized": -1.08
       }
     },
     "MUU": {
@@ -6440,6 +6474,14 @@ window.DASH = {
         {
           "date": "2026-12-02",
           "value": 52092.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 58020.63
+        },
+        {
+          "date": "2026-12-04",
+          "value": 52956.58
         }
       ],
       "aligned": [
@@ -6713,13 +6755,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-03",
-          "value": 52092.94
+          "value": 58020.63
         }
       ],
       "summary": {
-        "total_return_pct": -47.91,
+        "total_return_pct": -47.04,
         "max_drawdown_pct": -75.77,
-        "sharpe_annualized": -0.38
+        "sharpe_annualized": -0.32
       }
     }
   },
@@ -7030,8 +7072,8 @@ window.DASH = {
     },
     "mode": "execute",
     "gauge": {
-      "index": 47,
-      "label": "Neutral"
+      "index": 40,
+      "label": "Fear"
     },
     "calibration": {
       "TQQQ": {
@@ -7048,13 +7090,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-04 01:46:59",
+    "asof": "2026-12-05 08:49:39",
     "big_stories": [
       {
-        "title": "Cathie Wood sells $10.9 million of surging AI stock",
-        "link": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-10-9-million-of-surging-ai-stock-palantir-pltr?.tsrc=rss",
-        "ts": 1796336935,
-        "when": "Dec 03, 10:28 PM",
+        "title": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
+        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-targeted-foreign-051220640.html?.tsrc=rss",
+        "ts": 1796447540,
+        "when": "Dec 05, 05:12 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7066,10 +7108,10 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-softer-afternoon-204849624.html?.tsrc=rss",
-        "ts": 1796330929,
-        "when": "Dec 03, 08:48 PM",
+        "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-friday-184458242.html?.tsrc=rss",
+        "ts": 1796409898,
+        "when": "Dec 04, 06:44 PM",
         "ticker": "XLY",
         "industry": "Consumer Disc.",
         "theory": [
@@ -7117,10 +7159,82 @@ window.DASH = {
     ],
     "feed": [
       {
-        "title": "Cathie Wood sells $10.9 million of surging AI stock",
-        "link": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-10-9-million-of-surging-ai-stock-palantir-pltr?.tsrc=rss",
-        "ts": 1796336935,
-        "when": "Dec 03, 10:28 PM",
+        "title": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
+        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-targeted-foreign-051220640.html?.tsrc=rss",
+        "ts": 1796447540,
+        "when": "Dec 05, 05:12 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
+        "ts": 1796443152,
+        "when": "Dec 05, 03:59 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+        "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf?.tsrc=rss",
+        "ts": 1796414766,
+        "when": "Dec 04, 08:06 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Insider Alert: Palantir CTO Dumps $20 Million in Stock",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/insider-alert-palantir-cto-dumps-190059980.html?.tsrc=rss",
+        "ts": 1796410859,
+        "when": "Dec 04, 07:00 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-friday-184458242.html?.tsrc=rss",
+        "ts": 1796409898,
+        "when": "Dec 04, 06:44 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-9-1-since-153032790.html?.tsrc=rss",
+        "ts": 1796398232,
+        "when": "Dec 04, 03:30 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7134,8 +7248,8 @@ window.DASH = {
       {
         "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
         "link": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html?.tsrc=rss",
-        "ts": 1796332384,
-        "when": "Dec 03, 09:13 PM",
+        "ts": 1796397444,
+        "when": "Dec 04, 03:17 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7145,6 +7259,240 @@ window.DASH = {
           "T14"
         ],
         "sent": "neutral"
+      },
+      {
+        "title": "A $100 Billion Reason to Buy Palantir Stock Now",
+        "link": "https://www.barchart.com/story/news/9141821/a-100-billion-reason-to-buy-palantir-stock-now?.tsrc=rss",
+        "ts": 1796396352,
+        "when": "Dec 04, 02:59 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro",
+        "link": "https://finance.yahoo.com/markets/options/articles/kraken-launches-u-regulated-single-142445937.html?.tsrc=rss",
+        "ts": 1796394285,
+        "when": "Dec 04, 02:24 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-buy-wall-133002252.html?.tsrc=rss",
+        "ts": 1796391002,
+        "when": "Dec 04, 01:30 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Management Raised The Bar For Palantir Stock; Does The Chart Agree?",
+        "link": "https://www.trefis.com/stock/pltr/articles/631414/management-raised-the-bar-for-palantir-stock-does-the-chart-agree/2026-12-04?.tsrc=rss",
+        "ts": 1796390505,
+        "when": "Dec 04, 01:21 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
+        "link": "https://finance.yahoo.com/technology/ai/articles/ondas-integrates-ai-bro-platform-131300032.html?.tsrc=rss",
+        "ts": 1796389980,
+        "when": "Dec 04, 01:13 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Thiel Buys $122M, Sankar Sells $20M: Mixed Signals From Palantir Insiders",
+        "link": "https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/?.tsrc=rss",
+        "ts": 1796387890,
+        "when": "Dec 04, 12:38 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Bernstein Sees Palantir as “a Potential $100B+ ARR Decision-Making Platform.” Here’s What It Takes",
+        "link": "https://www.tikr.com/blog/bernstein-sees-palantir-as-a-potential-100b-arr-decision-making-platform-heres-what-it-takes?ref=yahoofinance&tlnk=yf-261204-vvf2vpx5&.tsrc=rss",
+        "ts": 1796387383,
+        "when": "Dec 04, 12:29 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "3 ETFs That Hold Tesla In Very Different Ways",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-tesla-very-121241820.html?.tsrc=rss",
+        "ts": 1796386361,
+        "when": "Dec 04, 12:12 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Trump Says the $1.5 Trillion Military Request “Cannot Be Cut!” That’s Great News for Palantir",
+        "link": "https://www.tikr.com/blog/trump-says-the-1-5-trillion-military-request-cannot-be-cut-thats-great-news-for-palantir?ref=yahoofinance&tlnk=yf-261204-w6px8j82&.tsrc=rss",
+        "ts": 1796386311,
+        "when": "Dec 04, 12:11 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Cathie Wood buys $36.7 million worth of crypto dip",
+        "link": "https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss",
+        "ts": 1796384317,
+        "when": "Dec 04, 11:38 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Can You Justify Buying Palantir Stock Today?",
+        "link": "https://www.trefis.com/stock/pltr/articles/631301/can-you-justify-buying-palantir-stock-today-2/2026-12-04?.tsrc=rss",
+        "ts": 1796383804,
+        "when": "Dec 04, 11:30 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Surf Air Mobility Provides Commercial Progress Update and Highlights SurfOS Efficiencies For On Demand and Airline Businesses",
+        "link": "https://finance.yahoo.com/technology/articles/surf-air-mobility-provides-commercial-113000600.html?.tsrc=rss",
+        "ts": 1796383800,
+        "when": "Dec 04, 11:30 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
+        "link": "https://www.barchart.com/story/news/9137092/marriott-international-stock-is-mar-outperforming-the-consumer-cyclical-sector?.tsrc=rss",
+        "ts": 1796382155,
+        "when": "Dec 04, 11:02 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Is Palantir Still a Millionaire-Maker Stock?",
+        "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/?.tsrc=rss",
+        "ts": 1796381582,
+        "when": "Dec 04, 10:53 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+        "link": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7&.tsrc=rss",
+        "ts": 1796374081,
+        "when": "Dec 04, 08:48 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir’s Louis Mosley reveals his AI fear: ‘What if we no longer live in a world where the West can be sovereign over its own fate?’",
+        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-louis-mosley-reveals-ai-080000591.html?.tsrc=rss",
+        "ts": 1796371200,
+        "when": "Dec 04, 08:00 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
       },
       {
         "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
@@ -7155,21 +7503,6 @@ window.DASH = {
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-        "link": "https://247wallst.com/investing/2026/12/03/c3-ai-stock-plunges-19-after-hours-as-it-pulls-its-full-year-forecast/?.tsrc=rss",
-        "ts": 1796323109,
-        "when": "Dec 03, 06:38 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
         ],
         "sent": "neutral"
       },
@@ -7186,126 +7519,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-        "link": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/?.tsrc=rss",
-        "ts": 1796320262,
-        "when": "Dec 03, 05:51 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
-        "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
-        "link": "https://finance.yahoo.com/m/31ccdbfa-df34-3510-aaef-199017dbb31e/morgan-stanley-%27bullish%27-on.html?.tsrc=rss",
-        "ts": 1796319669,
-        "when": "Dec 03, 05:41 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread",
-        "link": "https://finance.yahoo.com/m/071513cc-e6ed-39f3-8a5b-e4ddf7a97c60/palantir-stock-advance-sets.html?.tsrc=rss",
-        "ts": 1796318767,
-        "when": "Dec 03, 05:26 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.",
-        "link": "https://www.fool.com/investing/2026/12/03/michael-burry-nailed-the-nvidia-short-here-are-5-stocks-he-s-buying-now/?.tsrc=rss",
-        "ts": 1796317502,
-        "when": "Dec 03, 05:05 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
-        "link": "https://www.fool.com/investing/2026/12/03/palantir-is-down-13-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
-        "ts": 1796316301,
-        "when": "Dec 03, 04:45 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Ondas Deepens Defense AI Push With Palantir-Powered Regna AI – This Strategist Sees Bigger Opportunity In High-Margin Software Revenue",
-        "link": "https://stocktwits.com/news-articles/markets/equity/ondas-deepens-defense-ai-push-with-palantir-powered-regna-ai-this-strategist-sees-bigger-opportunity-in-high-margin-software-revenue/cN55vGIR9AX?.tsrc=rss",
-        "ts": 1796315712,
-        "when": "Dec 03, 04:35 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir’s Revenue Jumped 96%. Its Bookings Grew 6%. February’s Report Has to Close That Gap",
-        "link": "https://www.tikr.com/blog/palantirs-revenue-jumped-96-its-bookings-grew-6-februarys-report-has-to-close-that-gap?ref=yahoofinance&tlnk=yf-261203-w556533g&.tsrc=rss",
-        "ts": 1796313939,
-        "when": "Dec 03, 04:05 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Why Is Arista Networks (ANET) Up 11.4% Since Last Earnings Report?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/why-arista-networks-anet-11-153008475.html?.tsrc=rss",
-        "ts": 1796311808,
-        "when": "Dec 03, 03:30 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "The Average 1-Year CD Pays 1.81%, but Short-Term Treasury Funds Yield More Than Twice That",
         "link": "https://247wallst.com/investing/2026/12/03/the-average-1-year-cd-pays-1-81-but-short-term-treasury-funds-yield-more-than-twice-that/?.tsrc=rss",
         "ts": 1796311062,
@@ -7314,66 +7527,6 @@ window.DASH = {
         "industry": "Equities",
         "theory": [],
         "sent": "positive"
-      },
-      {
-        "title": "Palantir Just Got Major Wall Street Vote of Confidence",
-        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-just-got-major-wall-143653540.html?.tsrc=rss",
-        "ts": 1796308613,
-        "when": "Dec 03, 02:36 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Method Security Raises $140 Million to Shift the Balance of Cyber Power",
-        "link": "https://finance.yahoo.com/technology/ai/articles/method-security-raises-140-million-141500141.html?.tsrc=rss",
-        "ts": 1796307300,
-        "when": "Dec 03, 02:15 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir Soars 12% in a Week on a $300 Million Poland Deal. Stifel Calls It a “Clear Sovereign AI Beneficiary”",
-        "link": "https://www.tikr.com/blog/palantir-soars-12-in-a-week-on-a-300-million-poland-deal-stifel-calls-it-a-clear-sovereign-ai-beneficiary?ref=yahoofinance&tlnk=yf-261203-32x9jm76&.tsrc=rss",
-        "ts": 1796291533,
-        "when": "Dec 03, 09:52 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-        "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
-        "ts": 1796284873,
-        "when": "Dec 03, 08:01 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
       },
       {
         "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
@@ -7388,36 +7541,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/02/datadog-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "ts": 1796242802,
-        "when": "Dec 02, 08:20 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-wins-fresh-200957690.html?.tsrc=rss",
-        "ts": 1796242197,
-        "when": "Dec 02, 08:09 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "Macy’s Fell 14% After Raising Its Outlook. Here’s How Much the Selloff Mattered to XRT",
         "link": "https://247wallst.com/investing/etf/2026/12/02/macys-fell-14-after-raising-its-outlook-heres-how-much-the-selloff-mattered-to-xrt/?.tsrc=rss",
         "ts": 1796240225,
@@ -7430,21 +7553,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html?.tsrc=rss",
-        "ts": 1796238918,
-        "when": "Dec 02, 07:15 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Sector Update: Consumer Stocks Rise in Afternoon Trading",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-183944770.html?.tsrc=rss",
         "ts": 1796236784,
@@ -7453,36 +7561,6 @@ window.DASH = {
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-flat-over-171300735.html?.tsrc=rss",
-        "ts": 1796231580,
-        "when": "Dec 02, 05:13 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Why Did Palantir Stock Jump?",
-        "link": "https://www.trefis.com/stock/pltr/articles/630662/why-did-palantir-stock-jump/2026-12-02?.tsrc=rss",
-        "ts": 1796230369,
-        "when": "Dec 02, 04:52 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
         ],
         "sent": "neutral"
       },
@@ -7500,46 +7578,6 @@ window.DASH = {
           "T14"
         ],
         "sent": "negative"
-      },
-      {
-        "title": "ETFs Pull In $221B in November, Closing In on $2T for the Year",
-        "link": "http://www.etf.com/sections/monthly-etf-flows/etfs-pull-221b-november-closing-2t-year?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-        "ts": 1796171168,
-        "when": "Dec 02, 12:26 AM",
-        "ticker": "DRAM",
-        "industry": "AI Memory/HBM",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Daily ETF Flows: Outflows Hit DRAM",
-        "link": "http://www.etf.com/sections/daily-etf-flows/daily-etf-flows-outflows-hit-dram?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-        "ts": 1796167568,
-        "when": "Dec 01, 11:26 PM",
-        "ticker": "DRAM",
-        "industry": "AI Memory/HBM",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days",
-        "link": "https://247wallst.com/investing/2026/12/01/banks-just-pulled-65-billion-from-the-feds-standing-repo-facility-in-2-days/?.tsrc=rss",
-        "ts": 1796156228,
-        "when": "Dec 01, 08:17 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "neutral"
       }
     ]
   },
