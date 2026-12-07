@@ -144,7 +144,7 @@ window.DASH = {
       },
       "F2": {
         "prev_score": 1.5,
-        "score": 1.5,
+        "score": 2.0,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -165,7 +165,7 @@ window.DASH = {
       },
       "F5": {
         "prev_score": 3.1,
-        "score": 3.1,
+        "score": 3.5,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1796546111,
+    "asof_ts": 1796635803,
     "refresh_interval": 1440
   },
   "asof": "2026-12-03",
@@ -3402,9 +3402,45 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F5",
+      "name": "War / energy shock",
+      "type": "episodic",
+      "score": 3.5,
+      "level": 0.659,
+      "velocity": {
+        "label": "5d velocity",
+        "value": 0.0216,
+        "pct": 0.608
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Crude 5d momentum",
+          "value": 0.608
+        },
+        {
+          "label": "Gold 1d momentum",
+          "value": 0.78
+        }
+      ],
+      "theory_ids": [
+        "T21"
+      ],
+      "hedge_ticks": [
+        "GLD",
+        "GDX",
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-07",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F6",
@@ -3435,43 +3471,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F5",
-      "name": "War / energy shock",
-      "type": "episodic",
-      "score": 3.1,
-      "level": 0.577,
-      "velocity": {
-        "label": "5d velocity",
-        "value": 0.0008,
-        "pct": 0.49
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Crude 5d momentum",
-          "value": 0.49
-        },
-        {
-          "label": "Gold 1d momentum",
-          "value": 0.78
-        }
-      ],
-      "theory_ids": [
-        "T21"
-      ],
-      "hedge_ticks": [
-        "GLD",
-        "GDX",
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3505,7 +3505,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3540,7 +3540,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3570,9 +3570,39 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 2.0,
+      "level": 0.123,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.0059,
+        "pct": 0.29
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.123
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-07",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F4",
@@ -3601,37 +3631,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-06",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 1.5,
-      "level": 0.123,
-      "velocity": {
-        "label": "5d velocity",
-        "value": -0.0104,
-        "pct": 0.122
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.123
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-06",
+      "asof": "2026-12-07",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -3641,13 +3641,13 @@ window.DASH = {
     "label": "Fear"
   },
   "complacency": {
-    "index": 0.138,
+    "index": 0.126,
     "valuation_stretch": 0.36,
-    "fear_term": 0.383,
-    "divergence": 0.222,
-    "fear_avg": 3.47,
-    "regime": "moderate",
-    "note": "Moderate stress - hedges have a job to do.",
+    "fear_term": 0.35,
+    "divergence": 0.234,
+    "fear_avg": 3.6,
+    "regime": "stress",
+    "note": "Stress regime - broad equity drawdown active. Hedges should be paying.",
     "pay_check": {
       "fear_id": "F1",
       "fear_name": "AI / tech concentration pop",
@@ -7090,13 +7090,25 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-06 08:35:11",
+    "asof": "2026-12-07 09:30:03",
     "big_stories": [
       {
-        "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
-        "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss",
-        "ts": 1796518862,
-        "when": "Dec 06, 01:01 AM",
+        "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+        "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
+        "ts": 1796635085,
+        "when": "Dec 07, 09:18 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+        "link": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
+        "ts": 1796634182,
+        "when": "Dec 07, 09:03 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7105,19 +7117,7 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-friday-184458242.html?.tsrc=rss",
-        "ts": 1796409898,
-        "when": "Dec 04, 06:44 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
+        "sent": "positive"
       },
       {
         "title": "The Average 1-Year CD Pays 1.81%, but Short-Term Treasury Funds Yield More Than Twice That",
@@ -7158,6 +7158,63 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+        "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
+        "ts": 1796635085,
+        "when": "Dec 07, 09:18 AM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+        "link": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
+        "ts": 1796634182,
+        "when": "Dec 07, 09:03 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "British rival to Palantir backed by Schroders in $30m funding deal",
+        "link": "https://uk.finance.yahoo.com/news/british-rival-palantir-backed-schroders-090000442.html?.tsrc=rss",
+        "ts": 1796634000,
+        "when": "Dec 07, 09:00 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "AEVEX Heads These 3 Top Growth Stocks To Watch",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/aevex-heads-3-top-growth-100634843.html?.tsrc=rss",
+        "ts": 1796551594,
+        "when": "Dec 06, 10:06 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
         "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss",
@@ -7408,66 +7465,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Trump Says the $1.5 Trillion Military Request “Cannot Be Cut!” That’s Great News for Palantir",
-        "link": "https://www.tikr.com/blog/trump-says-the-1-5-trillion-military-request-cannot-be-cut-thats-great-news-for-palantir?ref=yahoofinance&tlnk=yf-261204-w6px8j82&.tsrc=rss",
-        "ts": 1796386311,
-        "when": "Dec 04, 12:11 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Cathie Wood buys $36.7 million worth of crypto dip",
-        "link": "https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss",
-        "ts": 1796384317,
-        "when": "Dec 04, 11:38 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Can You Justify Buying Palantir Stock Today?",
-        "link": "https://www.trefis.com/stock/pltr/articles/631301/can-you-justify-buying-palantir-stock-today-2/2026-12-04?.tsrc=rss",
-        "ts": 1796383804,
-        "when": "Dec 04, 11:30 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Surf Air Mobility Provides Commercial Progress Update and Highlights SurfOS Efficiencies For On Demand and Airline Businesses",
-        "link": "https://finance.yahoo.com/technology/articles/surf-air-mobility-provides-commercial-113000600.html?.tsrc=rss",
-        "ts": 1796383800,
-        "when": "Dec 04, 11:30 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
         "link": "https://www.barchart.com/story/news/9137092/marriott-international-stock-is-mar-outperforming-the-consumer-cyclical-sector?.tsrc=rss",
         "ts": 1796382155,
@@ -7476,21 +7473,6 @@ window.DASH = {
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Is Palantir Still a Millionaire-Maker Stock?",
-        "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/?.tsrc=rss",
-        "ts": 1796381582,
-        "when": "Dec 04, 10:53 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
         ],
         "sent": "neutral"
       },
@@ -7578,6 +7560,21 @@ window.DASH = {
           "T14"
         ],
         "sent": "negative"
+      },
+      {
+        "title": "ETFs Pull In $221B in November, Closing In on $2T for the Year",
+        "link": "http://www.etf.com/sections/monthly-etf-flows/etfs-pull-221b-november-closing-2t-year?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+        "ts": 1796171168,
+        "when": "Dec 02, 12:26 AM",
+        "ticker": "DRAM",
+        "industry": "AI Memory/HBM",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
       }
     ]
   },
