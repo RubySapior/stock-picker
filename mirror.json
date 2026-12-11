@@ -1,17 +1,17 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "strategy_id": "hypergrowth-sharpe-barbell",
   "strategy_name": "HyperGrowth Sharpe Barbell v5 - Conviction-First",
   "author": "RubySapior",
-  "total_value": 90179.56,
+  "total_value": 89777.56,
   "positions": [
     {
       "ticker": "SGOV",
       "sleeve": "Short-Term Bonds (SGOV)",
       "buy_date": "2026-08-11",
       "shares": 578.979076,
-      "current_value": 58190.29,
-      "pct_of_book": 64.53,
+      "current_value": 58211.14,
+      "pct_of_book": 64.84,
       "theory_ids": []
     },
     {
@@ -19,8 +19,8 @@
       "sleeve": "Crisis Alpha - Trend",
       "buy_date": "2026-08-10",
       "shares": 291.155922,
-      "current_value": 9235.47,
-      "pct_of_book": 10.24,
+      "current_value": 9180.15,
+      "pct_of_book": 10.23,
       "theory_ids": [
         "T6",
         "T18",
@@ -33,8 +33,8 @@
       "sleeve": "Tech/AI Growth",
       "buy_date": "2026-12-01",
       "shares": 125.185519,
-      "current_value": 5233.38,
-      "pct_of_book": 5.8,
+      "current_value": 5022.19,
+      "pct_of_book": 5.59,
       "theory_ids": [
         "T2",
         "T1"
@@ -45,8 +45,8 @@
       "sleeve": "Crisis Alpha - Carry Unwind",
       "buy_date": "2026-08-10",
       "shares": 69.42034,
-      "current_value": 3933.36,
-      "pct_of_book": 4.36,
+      "current_value": 3944.46,
+      "pct_of_book": 4.39,
       "theory_ids": [
         "T6",
         "T18",
@@ -58,8 +58,8 @@
       "sleeve": "Crisis Alpha - Down-Day Floor",
       "buy_date": "2026-08-10",
       "shares": 98.619327,
-      "current_value": 3218.93,
-      "pct_of_book": 3.57,
+      "current_value": 3214.99,
+      "pct_of_book": 3.58,
       "theory_ids": [
         "T6",
         "T17"
@@ -70,8 +70,8 @@
       "sleeve": "AI Power - Nuclear",
       "buy_date": "2026-12-02",
       "shares": 53.856655,
-      "current_value": 2903.95,
-      "pct_of_book": 3.22,
+      "current_value": 2863.02,
+      "pct_of_book": 3.19,
       "theory_ids": [
         "T3"
       ]
@@ -81,8 +81,8 @@
       "sleeve": "Contrarian Fear",
       "buy_date": "2026-08-10",
       "shares": 20.890784,
-      "current_value": 2418.94,
-      "pct_of_book": 2.68,
+      "current_value": 2427.3,
+      "pct_of_book": 2.7,
       "theory_ids": [
         "T13"
       ]
@@ -92,8 +92,8 @@
       "sleeve": "Tech/AI Growth",
       "buy_date": "2026-08-10",
       "shares": 11.413455,
-      "current_value": 2152.81,
-      "pct_of_book": 2.39,
+      "current_value": 2036.27,
+      "pct_of_book": 2.27,
       "theory_ids": [
         "T14",
         "T1"
@@ -104,8 +104,8 @@
       "sleeve": "Contrarian Fear",
       "buy_date": "2026-08-10",
       "shares": 28.05049,
-      "current_value": 1790.46,
-      "pct_of_book": 1.99,
+      "current_value": 1756.24,
+      "pct_of_book": 1.96,
       "theory_ids": [
         "T13"
       ]
@@ -115,8 +115,8 @@
       "sleeve": "Crisis Alpha - AI Bust",
       "buy_date": "2026-08-10",
       "shares": 18.800003,
-      "current_value": 1101.96,
-      "pct_of_book": 1.22,
+      "current_value": 1121.8,
+      "pct_of_book": 1.25,
       "theory_ids": [
         "T6",
         "T17"
