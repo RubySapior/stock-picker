@@ -136,14 +136,14 @@ window.DASH = {
     "disclaimer": "Simulated portfolio for tracking/learning. Not financial advice.",
     "fear_state": {
       "F1": {
-        "prev_score": 3.7,
+        "prev_score": 3.6,
         "score": 3.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 2.6,
+        "prev_score": 2.2,
         "score": 2.2,
         "days_above": 0,
         "confirmed": false,
@@ -157,14 +157,14 @@ window.DASH = {
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.8,
+        "prev_score": 1.7,
         "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 1.6,
+        "prev_score": 1.7,
         "score": 1.7,
         "days_above": 0,
         "confirmed": false,
@@ -178,11 +178,11 @@ window.DASH = {
         "last_above_date": null
       },
       "F7": {
-        "prev_score": 4.3,
+        "prev_score": 4.2,
         "score": 4.2,
-        "days_above": 3,
+        "days_above": 4,
         "confirmed": true,
-        "last_above_date": "2026-12-12"
+        "last_above_date": "2026-12-13"
       },
       "F8": {
         "prev_score": 3.2,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1797088999,
+    "asof_ts": 1797171096,
     "refresh_interval": 6
   },
   "asof": "2026-12-11",
@@ -775,7 +775,8 @@ window.DASH = {
         "reclaim_ticker": "NLR",
         "reclaim_level": 95.9318,
         "reentry_amount": 8878.38,
-        "realized_pnl": -2121.62
+        "realized_pnl": -2121.62,
+        "reentry_resolved": true
       },
       "sector": "Nuclear / Power",
       "leverage": 1.0,
@@ -3069,9 +3070,9 @@ window.DASH = {
       "prediction": "NLR + NUKZ combined outperform SPY over the next 12 months.",
       "tier": "B",
       "tier_reason": "Structural (data centers, 20-yr PPAs) but a rotation bet with pullback risk.",
-      "status": "paused",
+      "status": "abandoned",
       "created": "2026-08-10",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-13",
       "evidence": [
         "2026-08-10: Data centers 6.7-12% of US electricity by 2028; hyperscalers signed 20-yr PPAs; uranium $88/lb +34% YoY.",
         "2026-08-14: AI verdict AFFIRM (conf 80) - Nuclear power utility contracts and commercial SMR initiatives show persistent pricing power and utility capex expansion.",
@@ -3080,7 +3081,8 @@ window.DASH = {
         "2026-08-21: AI verdict AFFIRM (conf 75) - Nuclear power baseload demand for hyperscaler data centers maintains secular momentum.",
         "2026-09-11: AI verdict AFFIRM (conf 75) - Hyperscaler demand for 24/7 dedicated clean power continues to drive structural contracting tailwinds for nuclear generation.",
         "2026-09-11: AI verdict AFFIRM (conf 75) - Hyperscaler clean-power demand and utility contracting provide structural multi-year tailwinds for NLR and NUKZ.",
-        "2026-11-20: PAUSED - NLR stopped (backstop). Test suspended pending re-validation, not failed."
+        "2026-11-20: PAUSED - NLR stopped (backstop). Test suspended pending re-validation, not failed.",
+        "2026-12-13: ABANDONED - NLR failed to reclaim NLR >= 95.9318 within 60 days of vol-halt. Test resolved (falsified); capital stays reallocated."
       ],
       "paused_date": "2026-11-20",
       "pause_reason": "backstop",
@@ -3424,7 +3426,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3459,7 +3461,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3495,7 +3497,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3529,7 +3531,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3562,7 +3564,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3592,9 +3594,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     },
     {
       "id": "F4",
@@ -3623,7 +3625,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3659,7 +3661,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-12",
+      "asof": "2026-12-13",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -7248,13 +7250,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-12 15:23:19",
+    "asof": "2026-12-13 14:11:36",
     "big_stories": [
       {
-        "title": "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big Reason Why",
-        "link": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss",
-        "ts": 1797078045,
-        "when": "Dec 12, 12:20 PM",
+        "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
+        "link": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/?.tsrc=rss",
+        "ts": 1797157922,
+        "when": "Dec 13, 10:32 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7319,6 +7321,51 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
+        "link": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/?.tsrc=rss",
+        "ts": 1797157922,
+        "when": "Dec 13, 10:32 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
+        "link": "https://myfirstmillion.videonest.co/videos/1787279/he-went-from-20k-to-70m-using-a-strategy-anyone-ca-tcUPLOhuaa?.tsrc=rss",
+        "ts": 1797118447,
+        "when": "Dec 12, 11:34 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right?",
+        "link": "https://www.tikr.com/blog/palantir-has-the-best-financials-of-any-company-in-the-market-says-ceo-alex-karp-is-he-right?ref=yahoofinance&tlnk=yf-261212-fr5fj2x3&.tsrc=rss",
+        "ts": 1797093347,
+        "when": "Dec 12, 04:35 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big Reason Why",
         "link": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss",
@@ -7609,51 +7656,6 @@ window.DASH = {
           "T14"
         ],
         "sent": "negative"
-      },
-      {
-        "title": "Ondas Sential stock had a tough year, but its CEO touts its big revenue jump",
-        "link": "https://finance.yahoo.com/video/ondas-sential-stock-had-a-tough-year-but-its-ceo-touts-its-big-revenue-jump-222223154.html?.tsrc=rss",
-        "ts": 1796941343,
-        "when": "Dec 10, 10:22 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
-        "title": "Palantir CEO Alex Karp on AI's future",
-        "link": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html?.tsrc=rss",
-        "ts": 1796940645,
-        "when": "Dec 10, 10:10 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-        "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html?.tsrc=rss",
-        "ts": 1796940584,
-        "when": "Dec 10, 10:09 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
       },
       {
         "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
