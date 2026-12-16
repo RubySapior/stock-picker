@@ -137,55 +137,55 @@ window.DASH = {
     "fear_state": {
       "F1": {
         "prev_score": 3.6,
-        "score": 3.6,
+        "score": 3.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 1.8,
-        "score": 1.6,
+        "prev_score": 1.6,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 3.8,
-        "score": 4.2,
-        "days_above": 1,
+        "prev_score": 4.2,
+        "score": 3.8,
+        "days_above": 0,
         "confirmed": false,
-        "last_above_date": "2026-12-15"
+        "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.8,
-        "score": 1.5,
+        "prev_score": 1.5,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 2.1,
-        "score": 1.8,
+        "prev_score": 1.8,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.0,
+        "prev_score": 2.9,
         "score": 2.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F7": {
-        "prev_score": 4.1,
-        "score": 4.3,
-        "days_above": 6,
+        "prev_score": 4.3,
+        "score": 4.2,
+        "days_above": 7,
         "confirmed": true,
-        "last_above_date": "2026-12-15"
+        "last_above_date": "2026-12-16"
       },
       "F8": {
-        "prev_score": 3.1,
+        "prev_score": 3.2,
         "score": 3.2,
         "days_above": 0,
         "confirmed": false,
@@ -633,8 +633,8 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1797364916,
-    "refresh_interval": 6
+    "asof_ts": 1797422768,
+    "refresh_interval": 1440
   },
   "asof": "2026-12-15",
   "summary": {
@@ -3418,18 +3418,18 @@ window.DASH = {
       "id": "F7",
       "name": "Credit stress / HY spread",
       "type": "episodic",
-      "score": 4.3,
-      "level": 0.485,
+      "score": 4.2,
+      "level": 0.477,
       "velocity": {
         "label": "5d velocity",
-        "value": 0.0098,
-        "pct": 0.961
+        "value": 0.0084,
+        "pct": 0.953
       },
       "trend": null,
       "signals": [
         {
           "label": "HYG/LQD (credit spread proxy)",
-          "value": 0.485
+          "value": 0.477
         }
       ],
       "theory_ids": [
@@ -3440,30 +3440,30 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F3",
       "name": "China / Taiwan escalation",
       "type": "episodic",
-      "score": 4.2,
-      "level": 0.33,
+      "score": 3.8,
+      "level": 0.085,
       "velocity": {
         "label": "5d velocity",
-        "value": 0.0609,
-        "pct": 0.992
+        "value": 0.0399,
+        "pct": 0.976
       },
       "trend": null,
       "signals": [
         {
-          "label": "Gold 3d momentum",
-          "value": 0.646
+          "label": "HK equities drawdown",
+          "value": 0.103
         },
         {
-          "label": "HK equities drawdown",
-          "value": 0.119
+          "label": "Gold 3d momentum",
+          "value": 0.058
         }
       ],
       "theory_ids": [
@@ -3475,30 +3475,30 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "falling"
     },
     {
       "id": "F1",
       "name": "AI / tech concentration pop",
       "type": "structural",
-      "score": 3.6,
-      "level": 0.524,
+      "score": 3.7,
+      "level": 0.542,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.154,
-        "pct": 0.981
+        "value": 0.1591,
+        "pct": 0.99
       },
       "signals": [
         {
           "label": "QQQ/RSP concentration ratio",
-          "value": 0.881
+          "value": 0.915
         },
         {
           "label": "QQQ drawdown from 52w high",
-          "value": 0.167
+          "value": 0.168
         }
       ],
       "theory_ids": [
@@ -3511,7 +3511,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3520,21 +3520,21 @@ window.DASH = {
       "name": "Recession / growth freeze",
       "type": "structural",
       "score": 3.2,
-      "level": 0.483,
+      "level": 0.482,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.0486,
+        "value": 0.0514,
         "pct": 0.671
       },
       "signals": [
         {
           "label": "XLY/XLP (cyclical vs staples)",
-          "value": 0.912
+          "value": 0.915
         },
         {
           "label": "SPY below 200d MA",
-          "value": 0.054
+          "value": 0.049
         }
       ],
       "theory_ids": [
@@ -3545,7 +3545,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3558,17 +3558,17 @@ window.DASH = {
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": -0.0631,
+        "value": -0.0596,
         "pct": 0.005
       },
       "signals": [
         {
           "label": "TLT/SHY (long-vs-short duration)",
-          "value": 0.638
+          "value": 0.631
         },
         {
           "label": "10y yield level",
-          "value": 0.746
+          "value": 0.758
         }
       ],
       "theory_ids": [
@@ -3578,30 +3578,91 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 1.7,
+      "level": 0.081,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.0076,
+        "pct": 0.224
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.081
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-16",
+      "degraded": false,
+      "trend_dir": "flat"
+    },
+    {
+      "id": "F4",
+      "name": "Inflation resurgence",
+      "type": "structural",
+      "score": 1.7,
+      "level": 0.235,
+      "velocity": null,
+      "trend": {
+        "label": "50d trend",
+        "value": -0.0209,
+        "pct": 0.005
+      },
+      "signals": [
+        {
+          "label": "TIP/IEF (breakevens proxy)",
+          "value": 0.235
+        }
+      ],
+      "theory_ids": [
+        "T20"
+      ],
+      "hedge_ticks": [
+        "GLD",
+        "GDX",
+        "SGOV"
+      ],
+      "sizing": null,
+      "asof": "2026-12-16",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 1.8,
-      "level": 0.343,
+      "score": 1.7,
+      "level": 0.18,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.076,
-        "pct": 0.125
+        "value": -0.0612,
+        "pct": 0.18
       },
       "trend": null,
       "signals": [
         {
-          "label": "Gold 1d momentum",
-          "value": 0.849
+          "label": "Crude 5d momentum",
+          "value": 0.18
         },
         {
-          "label": "Crude 5d momentum",
-          "value": 0.125
+          "label": "Gold 1d momentum",
+          "value": 0.178
         }
       ],
       "theory_ids": [
@@ -3614,97 +3675,36 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "degraded": false,
-      "trend_dir": "falling"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 1.6,
-      "level": 0.085,
-      "velocity": {
-        "label": "5d velocity",
-        "value": -0.0091,
-        "pct": 0.165
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.085
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-15",
-      "degraded": false,
-      "trend_dir": "falling"
-    },
-    {
-      "id": "F4",
-      "name": "Inflation resurgence",
-      "type": "structural",
-      "score": 1.5,
-      "level": 0.188,
-      "velocity": null,
-      "trend": {
-        "label": "50d trend",
-        "value": -0.023,
-        "pct": 0.005
-      },
-      "signals": [
-        {
-          "label": "TIP/IEF (breakevens proxy)",
-          "value": 0.188
-        }
-      ],
-      "theory_ids": [
-        "T20"
-      ],
-      "hedge_ticks": [
-        "GLD",
-        "GDX",
-        "SGOV"
-      ],
-      "sizing": null,
-      "asof": "2026-12-15",
-      "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     }
   ],
   "fear_greed": {
-    "index": 23,
+    "index": 22,
     "label": "Extreme Fear"
   },
   "complacency": {
-    "index": 0.022,
-    "valuation_stretch": 0.092,
-    "fear_term": 0.242,
-    "divergence": 0.07,
-    "fear_avg": 4.03,
+    "index": 0.015,
+    "valuation_stretch": 0.054,
+    "fear_term": 0.275,
+    "divergence": 0.039,
+    "fear_avg": 3.9,
     "regime": "stress",
     "note": "Stress regime - broad equity drawdown active. Hedges should be paying.",
     "pay_check": {
       "fear_id": "F7",
       "fear_name": "Credit stress / HY spread",
-      "score": 4.3,
+      "score": 4.2,
       "checks": [
         {
           "ticker": "BTAL",
-          "ret_pct": 3.54,
+          "ret_pct": 1.48,
           "paying": true
         },
         {
           "ticker": "DBMF",
-          "ret_pct": -2.3,
+          "ret_pct": -0.85,
           "paying": false
         }
       ]
@@ -4071,10 +4071,6 @@ window.DASH = {
       {
         "date": "2026-12-14",
         "value": 90444.33
-      },
-      {
-        "date": "2026-12-15",
-        "value": 89994.34
       }
     ],
     "aligned": [
@@ -4364,13 +4360,13 @@ window.DASH = {
       },
       {
         "date": "2026-12-15",
-        "value": 89994.34
+        "value": 90444.33
       }
     ],
     "summary": {
-      "total_return_pct": -10.01,
+      "total_return_pct": -9.56,
       "max_drawdown_pct": -11.46,
-      "sharpe_annualized": -1.56
+      "sharpe_annualized": -1.49
     }
   },
   "benchmarks": {
@@ -4733,10 +4729,6 @@ window.DASH = {
         {
           "date": "2026-12-14",
           "value": 90444.33
-        },
-        {
-          "date": "2026-12-15",
-          "value": 89994.34
         }
       ],
       "aligned": [
@@ -5026,13 +5018,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-15",
-          "value": 89994.34
+          "value": 90444.33
         }
       ],
       "summary": {
-        "total_return_pct": -10.01,
+        "total_return_pct": -9.56,
         "max_drawdown_pct": -11.46,
-        "sharpe_annualized": -1.56
+        "sharpe_annualized": -1.49
       }
     },
     "QQQ": {
@@ -5394,10 +5386,6 @@ window.DASH = {
         {
           "date": "2026-12-14",
           "value": 87735.43
-        },
-        {
-          "date": "2026-12-15",
-          "value": 87860.41
         }
       ],
       "aligned": [
@@ -5687,13 +5675,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-15",
-          "value": 87860.41
+          "value": 87735.43
         }
       ],
       "summary": {
-        "total_return_pct": -12.14,
+        "total_return_pct": -12.26,
         "max_drawdown_pct": -19.9,
-        "sharpe_annualized": -1.17
+        "sharpe_annualized": -1.19
       }
     },
     "TQQQ": {
@@ -6055,10 +6043,6 @@ window.DASH = {
         {
           "date": "2026-12-14",
           "value": 59817.32
-        },
-        {
-          "date": "2026-12-15",
-          "value": 60034.4
         }
       ],
       "aligned": [
@@ -6348,13 +6332,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-15",
-          "value": 60034.4
+          "value": 59817.32
         }
       ],
       "summary": {
-        "total_return_pct": -39.97,
+        "total_return_pct": -40.18,
         "max_drawdown_pct": -51.1,
-        "sharpe_annualized": -1.36
+        "sharpe_annualized": -1.38
       }
     },
     "MUU": {
@@ -6716,10 +6700,6 @@ window.DASH = {
         {
           "date": "2026-12-14",
           "value": 53137.73
-        },
-        {
-          "date": "2026-12-15",
-          "value": 55867.97
         }
       ],
       "aligned": [
@@ -7009,13 +6989,13 @@ window.DASH = {
         },
         {
           "date": "2026-12-15",
-          "value": 55867.97
+          "value": 53137.73
         }
       ],
       "summary": {
-        "total_return_pct": -44.13,
+        "total_return_pct": -46.86,
         "max_drawdown_pct": -75.77,
-        "sharpe_annualized": -0.13
+        "sharpe_annualized": -0.21
       }
     }
   },
@@ -7326,7 +7306,7 @@ window.DASH = {
     },
     "mode": "execute",
     "gauge": {
-      "index": 23,
+      "index": 22,
       "label": "Extreme Fear"
     },
     "calibration": {
@@ -7344,25 +7324,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-15 20:01:56",
+    "asof": "2026-12-16 12:06:08",
     "big_stories": [
       {
-        "title": "Sector Update: Consumer Stocks Decline in Afternoon Trading",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-182708997.html?.tsrc=rss",
-        "ts": 1797359228,
-        "when": "Dec 15, 06:27 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html?.tsrc=rss",
-        "ts": 1797356220,
-        "when": "Dec 15, 05:37 PM",
+        "title": "Palantir and Zeta add Tealium data to expanded partnership",
+        "link": "https://www.verdict.co.uk/palantir-zeta-add-tealium-data/?.tsrc=rss",
+        "ts": 1797416184,
+        "when": "Dec 16, 10:16 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7370,6 +7338,18 @@ window.DASH = {
           "T7",
           "T2",
           "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204806845.html?.tsrc=rss",
+        "ts": 1797367686,
+        "when": "Dec 15, 08:48 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
         ],
         "sent": "neutral"
       },
@@ -7415,6 +7395,63 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Palantir and Zeta add Tealium data to expanded partnership",
+        "link": "https://www.verdict.co.uk/palantir-zeta-add-tealium-data/?.tsrc=rss",
+        "ts": 1797416184,
+        "when": "Dec 16, 10:16 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run",
+        "link": "https://247wallst.com/investing/2026/12/16/retirees-never-bought-palantir-their-tech-etf-did-after-its-2600-run/?.tsrc=rss",
+        "ts": 1797415793,
+        "when": "Dec 16, 10:09 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html?.tsrc=rss",
+        "ts": 1797371103,
+        "when": "Dec 15, 09:45 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204806845.html?.tsrc=rss",
+        "ts": 1797367686,
+        "when": "Dec 15, 08:48 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Sector Update: Consumer Stocks Decline in Afternoon Trading",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-182708997.html?.tsrc=rss",
@@ -7717,51 +7754,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META)",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-leading-next-163600995.html?.tsrc=rss",
-        "ts": 1797266160,
-        "when": "Dec 14, 04:36 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "BigBear.ai Trades at a 55% Discount: Is a Turnaround Likely in 2027?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/bigbear-ai-trades-55-discount-161100267.html?.tsrc=rss",
-        "ts": 1797264660,
-        "when": "Dec 14, 04:11 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Still Hold High Conviction in AI Trade? Buy These 4 ETFs Before '26 Ends",
-        "link": "https://finance.yahoo.com/technology/ai/articles/still-hold-high-conviction-ai-145200475.html?.tsrc=rss",
-        "ts": 1797259920,
-        "when": "Dec 14, 02:52 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Deficits Met Inflation Twice. T-Bills Kept $5 Million Safer Both Times",
         "link": "https://www.trefis.com/stock/tlt/articles/634433/deficits-met-inflation-twice-t-bills-kept-5-million-safer-both-times/2026-12-14?.tsrc=rss",
         "ts": 1797248114,
@@ -7818,21 +7810,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
-        "link": "https://www.fool.com/investing/2026/12/10/the-roundhill-memory-etf-just-had-its-longest-losing-streak-this-year-here-s-the-1-move-i-m-making-right-now/?.tsrc=rss",
-        "ts": 1796930522,
-        "when": "Dec 10, 07:22 PM",
-        "ticker": "DRAM",
-        "industry": "AI Memory/HBM",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
       }
     ]
   },
