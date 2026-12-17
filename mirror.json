@@ -763,6 +763,16 @@
       "price": 100.505,
       "amount": 186.41,
       "reason": "DIV $186.41 (0.323/sh x 577.1243) -> SGOV 1.8547 sh @ 100.50"
+    },
+    {
+      "ts": "2026-12-17 06:54:13",
+      "type": "dividend",
+      "ticker": "EZU",
+      "action": "cash",
+      "shares": 0.0,
+      "price": 0.0,
+      "amount": 0.98,
+      "reason": "DIV $0.98 (0.035/sh x 28.0505) -> cash"
     }
   ]
 }
