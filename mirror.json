@@ -9,9 +9,9 @@
       "ticker": "SGOV",
       "sleeve": "Short-Term Bonds (SGOV)",
       "buy_date": "2026-08-11",
-      "shares": 578.979076,
-      "current_value": 58070.27,
-      "pct_of_book": 64.22,
+      "shares": 541.074599,
+      "current_value": 54268.54,
+      "pct_of_book": 60.01,
       "theory_ids": []
     },
     {
@@ -37,6 +37,17 @@
       "pct_of_book": 5.75,
       "theory_ids": [
         "T2",
+        "T1"
+      ]
+    },
+    {
+      "ticker": "SMH",
+      "sleeve": "Tech/AI Growth",
+      "buy_date": "2026-12-19",
+      "shares": 8.490682,
+      "current_value": 3995.8,
+      "pct_of_book": 4.42,
+      "theory_ids": [
         "T1"
       ]
     },
@@ -773,6 +784,26 @@
       "price": 0.0,
       "amount": 0.98,
       "reason": "DIV $0.98 (0.035/sh x 28.0505) -> cash"
+    },
+    {
+      "ts": "2026-12-19 05:56:26",
+      "type": "dividend",
+      "ticker": "SGOV",
+      "action": "sgov",
+      "shares": 1.9282,
+      "price": 100.29,
+      "amount": 193.38,
+      "reason": "DIV $193.38 (0.334/sh x 578.9791) -> SGOV 1.9282 sh @ 100.29"
+    },
+    {
+      "ts": "2026-12-19 05:56:26",
+      "type": "re_entry",
+      "ticker": "SMH",
+      "action": "buy",
+      "shares": 8.4907,
+      "price": 470.61,
+      "amount": 3995.81,
+      "reason": "re-affirmed (SMH reclaimed 455.528, 2 close(s))"
     }
   ]
 }
