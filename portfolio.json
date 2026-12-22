@@ -142,50 +142,50 @@
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 3.0,
-        "score": 2.4,
+        "prev_score": 2.4,
+        "score": 3.2,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
         "prev_score": 3.7,
-        "score": 3.7,
+        "score": 2.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
         "prev_score": 1.6,
-        "score": 1.6,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 3.6,
-        "score": 3.5,
-        "days_above": 0,
+        "prev_score": 3.5,
+        "score": 4.0,
+        "days_above": 1,
         "confirmed": false,
-        "last_above_date": null
+        "last_above_date": "2026-12-22"
       },
       "F6": {
         "prev_score": 3.4,
-        "score": 3.4,
+        "score": 3.5,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F7": {
         "prev_score": 1.8,
-        "score": 1.8,
+        "score": 1.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F8": {
         "prev_score": 2.5,
-        "score": 2.5,
+        "score": 2.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -2559,7 +2559,7 @@
         }
       }
     ],
-    "dividends": 581.9
+    "dividends": 598.13
   },
   "events": [
     {
@@ -3509,6 +3509,34 @@
       "buy_price": 470.61,
       "shares": 8.4907,
       "realized_pnl": 0
+    },
+    {
+      "date": "2026-12-22",
+      "ts": "07:20:00",
+      "ticker": "XLY",
+      "name": "Consumer Discretionary Select Sector SPDR Fund",
+      "reason": "dividend",
+      "note": "DIV $5.68 (0.272/sh x 20.8908) -> SGOV 0.0566 sh @ 100.30",
+      "action": "sgov",
+      "state": null,
+      "price": 100.3,
+      "shares": 0.0566,
+      "amount": 5.68,
+      "realized_pnl": 0
+    },
+    {
+      "date": "2026-12-22",
+      "ts": "07:20:00",
+      "ticker": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "reason": "dividend",
+      "note": "DIV $10.55 (1.242/sh x 8.4907) -> SGOV 0.1052 sh @ 100.30",
+      "action": "sgov",
+      "state": null,
+      "price": 100.3,
+      "shares": 0.1052,
+      "amount": 10.55,
+      "realized_pnl": 0
     }
   ],
   "orders": [
@@ -3991,7 +4019,7 @@
       "status": "open",
       "thesis": "B-TIER CONVICTION (revised up from C). The sentiment-vs-spending divergence is documented (HB Wealth Aug 2026): sentiment 'very sour' while job growth improves and spending stays resilient. De-rated discretionary + resilient fundamentals + tariffs eased from extremes = concrete contrarian setup. Kept at 2.5k.",
       "entry_note": "Fear buy WITH a catalyst (improving jobs), unlike KWEB.",
-      "last_div_date": "2026-09-21"
+      "last_div_date": "2026-12-21"
     },
     {
       "id": "EZU",
@@ -4219,8 +4247,8 @@
       "theory_ids": [],
       "buy_date": "2026-08-11",
       "buy_price": 100.505,
-      "shares": 541.074599,
-      "cost": 54424.77,
+      "shares": 541.236413,
+      "cost": 54441.0,
       "take_profit_pct": 0.0,
       "stop_loss_pct": -0.1,
       "status": "open",
@@ -4319,7 +4347,8 @@
       ],
       "status": "open",
       "thesis": "A-TIER CONVICTION (T1). 1x semis core, no leveraged-decay risk - the 'battle-tested' ballast that keeps AI exposure without a decay tail. [RE-ENTRY on 2026-12-19: theory re-affirmed after SMH reclaimed 455.528]",
-      "entry_note": "Vol-halt re-entry: index reclaim confirmed the test continues."
+      "entry_note": "Vol-halt re-entry: index reclaim confirmed the test continues.",
+      "last_div_date": "2026-12-21"
     }
   ],
   "theories": [

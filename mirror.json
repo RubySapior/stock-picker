@@ -9,9 +9,9 @@
       "ticker": "SGOV",
       "sleeve": "Short-Term Bonds (SGOV)",
       "buy_date": "2026-08-11",
-      "shares": 541.074599,
-      "current_value": 54268.54,
-      "pct_of_book": 60.01,
+      "shares": 541.236413,
+      "current_value": 54284.77,
+      "pct_of_book": 60.03,
       "theory_ids": []
     },
     {
@@ -804,6 +804,26 @@
       "price": 470.61,
       "amount": 3995.81,
       "reason": "re-affirmed (SMH reclaimed 455.528, 2 close(s))"
+    },
+    {
+      "ts": "2026-12-22 07:20:00",
+      "type": "dividend",
+      "ticker": "XLY",
+      "action": "sgov",
+      "shares": 0.0566,
+      "price": 100.3,
+      "amount": 5.68,
+      "reason": "DIV $5.68 (0.272/sh x 20.8908) -> SGOV 0.0566 sh @ 100.30"
+    },
+    {
+      "ts": "2026-12-22 07:20:00",
+      "type": "dividend",
+      "ticker": "SMH",
+      "action": "sgov",
+      "shares": 0.1052,
+      "price": 100.3,
+      "amount": 10.55,
+      "reason": "DIV $10.55 (1.242/sh x 8.4907) -> SGOV 0.1052 sh @ 100.30"
     }
   ]
 }
