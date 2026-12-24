@@ -143,35 +143,35 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 3.1,
-        "score": 2.9,
+        "prev_score": 2.9,
+        "score": 3.2,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 2.8,
-        "score": 1.3,
+        "prev_score": 1.3,
+        "score": 1.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.7,
+        "prev_score": 1.8,
         "score": 1.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 3.9,
-        "score": 3.5,
+        "prev_score": 3.5,
+        "score": 2.8,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.5,
+        "prev_score": 3.6,
         "score": 3.6,
         "days_above": 0,
         "confirmed": false,
@@ -179,7 +179,7 @@ window.DASH = {
       },
       "F7": {
         "prev_score": 1.4,
-        "score": 1.4,
+        "score": 1.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -633,8 +633,8 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1798054107,
-    "refresh_interval": 6
+    "asof_ts": 1798095915,
+    "refresh_interval": 1440
   },
   "asof": "2026-12-23",
   "summary": {
@@ -865,8 +865,8 @@ window.DASH = {
       "underlying_stop_pct": -0.08,
       "underlying_buy_price": 720.87,
       "dynamic_stop_pct": -0.08,
-      "underlying_ema20": 704.1327960570795,
-      "underlying_atr14": 12.87043957733977,
+      "underlying_ema20": 698.5625394093773,
+      "underlying_atr14": 12.878540868623004,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -908,8 +908,8 @@ window.DASH = {
       "underlying_stop_pct": -0.09,
       "underlying_buy_price": 529.39,
       "dynamic_stop_pct": -0.09,
-      "underlying_ema20": 424.60953399739435,
-      "underlying_atr14": 38.39419884392856,
+      "underlying_ema20": 373.3303446742196,
+      "underlying_atr14": 34.118621546580535,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -1025,8 +1025,8 @@ window.DASH = {
       "underlying_stop_pct": -0.09,
       "underlying_buy_price": 511.06,
       "dynamic_stop_pct": -0.0921,
-      "underlying_ema20": 424.60953399739435,
-      "underlying_atr14": 38.39419884392856,
+      "underlying_ema20": 373.3303446742196,
+      "underlying_atr14": 34.118621546580535,
       "runner_active": false,
       "base_trimmed": false,
       "theory_ids": [
@@ -3547,17 +3547,17 @@ window.DASH = {
       "name": "Rates shock / duration liquidation",
       "type": "structural",
       "score": 3.6,
-      "level": 0.895,
+      "level": 0.883,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": -0.0256,
-        "pct": 0.057
+        "value": -0.0236,
+        "pct": 0.071
       },
       "signals": [
         {
           "label": "TLT/SHY (long-vs-short duration)",
-          "value": 0.904
+          "value": 0.885
         },
         {
           "label": "10y yield level",
@@ -3571,66 +3571,30 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
       "trend_dir": "flat"
-    },
-    {
-      "id": "F5",
-      "name": "War / energy shock",
-      "type": "episodic",
-      "score": 3.5,
-      "level": 0.57,
-      "velocity": {
-        "label": "5d velocity",
-        "value": 0.0311,
-        "pct": 0.647
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Crude 5d momentum",
-          "value": 0.647
-        },
-        {
-          "label": "Gold 1d momentum",
-          "value": 0.39
-        }
-      ],
-      "theory_ids": [
-        "T21"
-      ],
-      "hedge_ticks": [
-        "GLD",
-        "GDX",
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-23",
-      "degraded": false,
-      "trend_dir": "falling"
     },
     {
       "id": "F1",
       "name": "AI / tech concentration pop",
       "type": "structural",
       "score": 3.2,
-      "level": 0.4,
+      "level": 0.39,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.1074,
-        "pct": 0.91
+        "value": 0.1026,
+        "pct": 0.895
       },
       "signals": [
         {
           "label": "QQQ/RSP concentration ratio",
-          "value": 0.688
+          "value": 0.673
         },
         {
           "label": "QQQ drawdown from 52w high",
-          "value": 0.111
+          "value": 0.107
         }
       ],
       "theory_ids": [
@@ -3643,7 +3607,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3651,18 +3615,18 @@ window.DASH = {
       "id": "F2",
       "name": "Yen-carry unwind",
       "type": "episodic",
-      "score": 2.9,
-      "level": 0.081,
+      "score": 3.2,
+      "level": 0.077,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0003,
-        "pct": 0.631
+        "value": 0.0016,
+        "pct": 0.749
       },
       "trend": null,
       "signals": [
         {
           "label": "Yen strength (FXY level)",
-          "value": 0.081
+          "value": 0.077
         }
       ],
       "theory_ids": [
@@ -3673,7 +3637,43 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
+      "degraded": false,
+      "trend_dir": "rising"
+    },
+    {
+      "id": "F5",
+      "name": "War / energy shock",
+      "type": "episodic",
+      "score": 2.8,
+      "level": 0.484,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.0087,
+        "pct": 0.431
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Crude 5d momentum",
+          "value": 0.431
+        },
+        {
+          "label": "Gold 1d momentum",
+          "value": 0.606
+        }
+      ],
+      "theory_ids": [
+        "T21"
+      ],
+      "hedge_ticks": [
+        "GLD",
+        "GDX",
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-24",
       "degraded": false,
       "trend_dir": "falling"
     },
@@ -3682,17 +3682,17 @@ window.DASH = {
       "name": "Recession / growth freeze",
       "type": "structural",
       "score": 2.4,
-      "level": 0.385,
+      "level": 0.381,
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": 0.0016,
-        "pct": 0.29
+        "value": 0.0039,
+        "pct": 0.3
       },
       "signals": [
         {
           "label": "XLY/XLP (cyclical vs staples)",
-          "value": 0.769
+          "value": 0.762
         },
         {
           "label": "SPY below 200d MA",
@@ -3707,7 +3707,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3720,8 +3720,8 @@ window.DASH = {
       "velocity": null,
       "trend": {
         "label": "50d trend",
-        "value": -0.0187,
-        "pct": 0.033
+        "value": -0.0181,
+        "pct": 0.038
       },
       "signals": [
         {
@@ -3738,7 +3738,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3746,18 +3746,18 @@ window.DASH = {
       "id": "F7",
       "name": "Credit stress / HY spread",
       "type": "episodic",
-      "score": 1.4,
-      "level": 0.312,
+      "score": 1.6,
+      "level": 0.335,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0138,
-        "pct": 0.008
+        "value": -0.0087,
+        "pct": 0.075
       },
       "trend": null,
       "signals": [
         {
           "label": "HYG/LQD (credit spread proxy)",
-          "value": 0.312
+          "value": 0.335
         }
       ],
       "theory_ids": [
@@ -3768,30 +3768,30 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
     },
     {
       "id": "F3",
       "name": "China / Taiwan escalation",
       "type": "episodic",
-      "score": 1.3,
-      "level": 0.126,
+      "score": 1.4,
+      "level": 0.209,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0376,
-        "pct": 0.059
+        "value": -0.0402,
+        "pct": 0.039
       },
       "trend": null,
       "signals": [
         {
           "label": "Gold 3d momentum",
-          "value": 0.183
+          "value": 0.393
         },
         {
           "label": "HK equities drawdown",
-          "value": 0.088
+          "value": 0.086
         }
       ],
       "theory_ids": [
@@ -3803,21 +3803,21 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     }
   ],
   "fear_greed": {
-    "index": 51,
+    "index": 49,
     "label": "Neutral"
   },
   "complacency": {
-    "index": 0.225,
-    "valuation_stretch": 0.575,
-    "fear_term": 0.392,
-    "divergence": 0.35,
-    "fear_avg": 3.43,
+    "index": 0.266,
+    "valuation_stretch": 0.64,
+    "fear_term": 0.417,
+    "divergence": 0.373,
+    "fear_avg": 3.33,
     "regime": "watchful",
     "note": "Calm but watchful - some macro stress under the surface. Keep the hedge stack on.",
     "pay_check": {
@@ -3827,27 +3827,14 @@ window.DASH = {
       "checks": [
         {
           "ticker": "SGOV",
-          "ret_pct": 0.16,
+          "ret_pct": 0.17,
           "paying": true
         }
       ]
     }
   },
   "fear_sizing": null,
-  "hedge_harvest": {
-    "asof": "2026-12-23",
-    "items": [
-      {
-        "ticker": "DBMF",
-        "pct": 50,
-        "z": 2.19,
-        "reasons": [
-          "DBMF 2.2sigma above 50d mean",
-          "growth vol-halt ACTIVE (TQQQ halted) - redeploy at the bottom"
-        ]
-      }
-    ]
-  },
+  "hedge_harvest": null,
   "benchmark": {
     "label": "S&P 500 (SPY)",
     "start_value": 100000,
@@ -4229,8 +4216,12 @@ window.DASH = {
         "value": 95169.29
       },
       {
+        "date": "2026-12-22",
+        "value": 94807.6
+      },
+      {
         "date": "2026-12-23",
-        "value": 95294.19
+        "value": 95554.4
       }
     ],
     "aligned": [
@@ -4532,17 +4523,17 @@ window.DASH = {
       },
       {
         "date": "2026-12-22",
-        "value": 95169.29
+        "value": 94807.6
       },
       {
         "date": "2026-12-23",
-        "value": 95294.19
+        "value": 95554.4
       }
     ],
     "summary": {
-      "total_return_pct": -4.71,
+      "total_return_pct": -4.45,
       "max_drawdown_pct": -11.62,
-      "sharpe_annualized": -0.59
+      "sharpe_annualized": -0.55
     }
   },
   "benchmarks": {
@@ -4927,8 +4918,12 @@ window.DASH = {
           "value": 95169.29
         },
         {
+          "date": "2026-12-22",
+          "value": 94807.6
+        },
+        {
           "date": "2026-12-23",
-          "value": 95294.19
+          "value": 95554.4
         }
       ],
       "aligned": [
@@ -5230,17 +5225,17 @@ window.DASH = {
         },
         {
           "date": "2026-12-22",
-          "value": 95169.29
+          "value": 94807.6
         },
         {
           "date": "2026-12-23",
-          "value": 95294.19
+          "value": 95554.4
         }
       ],
       "summary": {
-        "total_return_pct": -4.71,
+        "total_return_pct": -4.45,
         "max_drawdown_pct": -11.62,
-        "sharpe_annualized": -0.59
+        "sharpe_annualized": -0.55
       }
     },
     "QQQ": {
@@ -5257,11 +5252,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.59
+          "value": 100392.58
         },
         {
           "date": "2026-08-13",
-          "value": 101553.67
+          "value": 101553.69
         },
         {
           "date": "2026-08-14",
@@ -5285,7 +5280,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.31
+          "value": 98969.29
         },
         {
           "date": "2026-08-24",
@@ -5333,7 +5328,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.43
+          "value": 99367.42
         },
         {
           "date": "2026-09-10",
@@ -5624,8 +5619,12 @@ window.DASH = {
           "value": 94313.94
         },
         {
+          "date": "2026-12-22",
+          "value": 93089.79
+        },
+        {
           "date": "2026-12-23",
-          "value": 93821.5
+          "value": 94212.39
         }
       ],
       "aligned": [
@@ -5639,11 +5638,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.59
+          "value": 100392.58
         },
         {
           "date": "2026-08-13",
-          "value": 101553.67
+          "value": 101553.69
         },
         {
           "date": "2026-08-14",
@@ -5667,7 +5666,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.31
+          "value": 98969.29
         },
         {
           "date": "2026-08-24",
@@ -5715,7 +5714,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.43
+          "value": 99367.42
         },
         {
           "date": "2026-09-10",
@@ -5927,17 +5926,17 @@ window.DASH = {
         },
         {
           "date": "2026-12-22",
-          "value": 94313.94
+          "value": 93089.79
         },
         {
           "date": "2026-12-23",
-          "value": 93821.5
+          "value": 94212.39
         }
       ],
       "summary": {
-        "total_return_pct": -6.18,
+        "total_return_pct": -5.79,
         "max_drawdown_pct": -19.9,
-        "sharpe_annualized": -0.46
+        "sharpe_annualized": -0.41
       }
     },
     "TQQQ": {
@@ -5950,39 +5949,39 @@ window.DASH = {
         },
         {
           "date": "2026-08-11",
-          "value": 98997.25
+          "value": 98997.3
         },
         {
           "date": "2026-08-12",
-          "value": 101083.93
+          "value": 101083.92
         },
         {
           "date": "2026-08-13",
-          "value": 104539.25
+          "value": 104539.27
         },
         {
           "date": "2026-08-14",
-          "value": 104051.45
+          "value": 104051.41
         },
         {
           "date": "2026-08-17",
-          "value": 103522.92
+          "value": 103522.94
         },
         {
           "date": "2026-08-18",
-          "value": 98279.06
+          "value": 98279.14
         },
         {
           "date": "2026-08-19",
-          "value": 97642.2
+          "value": 97642.19
         },
         {
           "date": "2026-08-20",
-          "value": 95501.35
+          "value": 95501.34
         },
         {
           "date": "2026-08-21",
-          "value": 96436.21
+          "value": 96436.31
         },
         {
           "date": "2026-08-24",
@@ -5990,27 +5989,27 @@ window.DASH = {
         },
         {
           "date": "2026-08-25",
-          "value": 95216.79
+          "value": 95216.8
         },
         {
           "date": "2026-08-26",
-          "value": 95487.77
+          "value": 95487.71
         },
         {
           "date": "2026-08-27",
-          "value": 99322.41
+          "value": 99322.45
         },
         {
           "date": "2026-08-28",
-          "value": 97357.64
+          "value": 97357.66
         },
         {
           "date": "2026-08-31",
-          "value": 97452.54
+          "value": 97452.5
         },
         {
           "date": "2026-09-01",
-          "value": 93699.09
+          "value": 93699.12
         },
         {
           "date": "2026-09-02",
@@ -6018,47 +6017,47 @@ window.DASH = {
         },
         {
           "date": "2026-09-03",
-          "value": 97601.61
+          "value": 97601.59
         },
         {
           "date": "2026-09-04",
-          "value": 98062.25
+          "value": 98062.33
         },
         {
           "date": "2026-09-08",
-          "value": 97777.69
+          "value": 97777.79
         },
         {
           "date": "2026-09-09",
-          "value": 96951.16
+          "value": 96951.15
         },
         {
           "date": "2026-09-10",
-          "value": 93780.41
+          "value": 93780.47
         },
         {
           "date": "2026-09-11",
-          "value": 96178.81
+          "value": 96178.89
         },
         {
           "date": "2026-09-14",
-          "value": 93861.73
+          "value": 93861.69
         },
         {
           "date": "2026-09-15",
-          "value": 92005.44
+          "value": 92005.37
         },
         {
           "date": "2026-09-16",
-          "value": 92046.03
+          "value": 92045.98
         },
         {
           "date": "2026-09-17",
-          "value": 96720.77
+          "value": 96720.85
         },
         {
           "date": "2026-09-18",
-          "value": 98428.13
+          "value": 98428.08
         },
         {
           "date": "2026-09-21",
@@ -6066,75 +6065,75 @@ window.DASH = {
         },
         {
           "date": "2026-09-22",
-          "value": 109525.7
+          "value": 109525.66
         },
         {
           "date": "2026-09-23",
-          "value": 106791.42
+          "value": 106791.47
         },
         {
           "date": "2026-09-24",
-          "value": 106682.81
+          "value": 106682.86
         },
         {
           "date": "2026-09-25",
-          "value": 108067.6
+          "value": 108067.67
         },
         {
           "date": "2026-09-28",
-          "value": 104592.06
+          "value": 104592.01
         },
         {
           "date": "2026-09-29",
-          "value": 105162.26
+          "value": 105162.32
         },
         {
           "date": "2026-09-30",
-          "value": 105936.12
+          "value": 105936.08
         },
         {
           "date": "2026-10-01",
-          "value": 106886.46
+          "value": 106886.45
         },
         {
           "date": "2026-10-02",
-          "value": 109981.86
+          "value": 109981.9
         },
         {
           "date": "2026-10-05",
-          "value": 112846.47
+          "value": 112846.51
         },
         {
           "date": "2026-10-06",
-          "value": 114380.59
+          "value": 114380.54
         },
         {
           "date": "2026-10-07",
-          "value": 113525.28
+          "value": 113525.29
         },
         {
           "date": "2026-10-08",
-          "value": 108922.91
+          "value": 108922.92
         },
         {
           "date": "2026-10-09",
-          "value": 110348.42
+          "value": 110348.48
         },
         {
           "date": "2026-10-12",
-          "value": 108081.18
+          "value": 108081.16
         },
         {
           "date": "2026-10-13",
-          "value": 106995.07
+          "value": 106995.06
         },
         {
           "date": "2026-10-14",
-          "value": 100627.77
+          "value": 100627.81
         },
         {
           "date": "2026-10-15",
-          "value": 100220.48
+          "value": 100220.49
         },
         {
           "date": "2026-10-16",
@@ -6146,11 +6145,11 @@ window.DASH = {
         },
         {
           "date": "2026-10-20",
-          "value": 95590.95
+          "value": 95591.0
         },
         {
           "date": "2026-10-21",
-          "value": 98577.74
+          "value": 98577.71
         },
         {
           "date": "2026-10-22",
@@ -6158,11 +6157,11 @@ window.DASH = {
         },
         {
           "date": "2026-10-23",
-          "value": 89997.5
+          "value": 89997.52
         },
         {
           "date": "2026-10-26",
-          "value": 92902.84
+          "value": 92902.87
         },
         {
           "date": "2026-10-27",
@@ -6170,35 +6169,35 @@ window.DASH = {
         },
         {
           "date": "2026-10-28",
-          "value": 98238.34
+          "value": 98238.39
         },
         {
           "date": "2026-10-29",
-          "value": 94029.67
+          "value": 94029.72
         },
         {
           "date": "2026-10-30",
-          "value": 84186.83
+          "value": 84186.81
         },
         {
           "date": "2026-11-02",
-          "value": 80724.87
+          "value": 80724.92
         },
         {
           "date": "2026-11-03",
-          "value": 82204.69
+          "value": 82204.72
         },
         {
           "date": "2026-11-04",
-          "value": 84499.09
+          "value": 84499.15
         },
         {
           "date": "2026-11-05",
-          "value": 68519.75
+          "value": 68519.71
         },
         {
           "date": "2026-11-06",
-          "value": 70936.33
+          "value": 70936.39
         },
         {
           "date": "2026-11-09",
@@ -6206,23 +6205,23 @@ window.DASH = {
         },
         {
           "date": "2026-11-10",
-          "value": 76787.73
+          "value": 76787.7
         },
         {
           "date": "2026-11-11",
-          "value": 82055.35
+          "value": 82055.36
         },
         {
           "date": "2026-11-12",
-          "value": 81295.07
+          "value": 81295.09
         },
         {
           "date": "2026-11-13",
-          "value": 78308.28
+          "value": 78308.25
         },
         {
           "date": "2026-11-16",
-          "value": 71995.29
+          "value": 71995.24
         },
         {
           "date": "2026-11-17",
@@ -6230,99 +6229,103 @@ window.DASH = {
         },
         {
           "date": "2026-11-18",
-          "value": 71194.28
+          "value": 71194.36
         },
         {
           "date": "2026-11-19",
-          "value": 66537.6
+          "value": 66537.62
         },
         {
           "date": "2026-11-20",
-          "value": 55934.49
+          "value": 55934.44
         },
         {
           "date": "2026-11-23",
-          "value": 66659.79
+          "value": 66659.85
         },
         {
           "date": "2026-11-24",
-          "value": 62709.08
+          "value": 62709.15
         },
         {
           "date": "2026-11-25",
-          "value": 61473.63
+          "value": 61473.69
         },
         {
           "date": "2026-11-27",
-          "value": 66320.38
+          "value": 66320.4
         },
         {
           "date": "2026-11-30",
-          "value": 68383.98
+          "value": 68383.99
         },
         {
           "date": "2026-12-01",
-          "value": 72131.05
+          "value": 72131.1
         },
         {
           "date": "2026-12-02",
-          "value": 70963.49
+          "value": 70963.51
         },
         {
           "date": "2026-12-03",
-          "value": 72864.17
+          "value": 72864.12
         },
         {
           "date": "2026-12-04",
-          "value": 67053.5
+          "value": 67053.55
         },
         {
           "date": "2026-12-07",
-          "value": 63835.91
+          "value": 63835.86
         },
         {
           "date": "2026-12-08",
-          "value": 65424.34
+          "value": 65424.4
         },
         {
           "date": "2026-12-09",
-          "value": 66686.94
+          "value": 66686.97
         },
         {
           "date": "2026-12-10",
-          "value": 60251.76
+          "value": 60251.72
         },
         {
           "date": "2026-12-11",
-          "value": 62342.51
+          "value": 62342.57
         },
         {
           "date": "2026-12-14",
-          "value": 59817.32
+          "value": 59817.28
         },
         {
           "date": "2026-12-15",
-          "value": 58296.77
+          "value": 58296.74
         },
         {
           "date": "2026-12-16",
-          "value": 61704.43
+          "value": 61704.4
         },
         {
           "date": "2026-12-17",
-          "value": 69931.68
+          "value": 69931.65
         },
         {
           "date": "2026-12-18",
-          "value": 73149.27
+          "value": 73149.34
         },
         {
           "date": "2026-12-21",
-          "value": 73570.14
+          "value": 73570.15
+        },
+        {
+          "date": "2026-12-22",
+          "value": 70705.54
         },
         {
           "date": "2026-12-23",
-          "value": 72076.74
+          "value": 73206.16
         }
       ],
       "aligned": [
@@ -6332,39 +6335,39 @@ window.DASH = {
         },
         {
           "date": "2026-08-11",
-          "value": 98997.25
+          "value": 98997.3
         },
         {
           "date": "2026-08-12",
-          "value": 101083.93
+          "value": 101083.92
         },
         {
           "date": "2026-08-13",
-          "value": 104539.25
+          "value": 104539.27
         },
         {
           "date": "2026-08-14",
-          "value": 104051.45
+          "value": 104051.41
         },
         {
           "date": "2026-08-17",
-          "value": 103522.92
+          "value": 103522.94
         },
         {
           "date": "2026-08-18",
-          "value": 98279.06
+          "value": 98279.14
         },
         {
           "date": "2026-08-19",
-          "value": 97642.2
+          "value": 97642.19
         },
         {
           "date": "2026-08-20",
-          "value": 95501.35
+          "value": 95501.34
         },
         {
           "date": "2026-08-21",
-          "value": 96436.21
+          "value": 96436.31
         },
         {
           "date": "2026-08-24",
@@ -6372,27 +6375,27 @@ window.DASH = {
         },
         {
           "date": "2026-08-25",
-          "value": 95216.79
+          "value": 95216.8
         },
         {
           "date": "2026-08-26",
-          "value": 95487.77
+          "value": 95487.71
         },
         {
           "date": "2026-08-27",
-          "value": 99322.41
+          "value": 99322.45
         },
         {
           "date": "2026-08-28",
-          "value": 97357.64
+          "value": 97357.66
         },
         {
           "date": "2026-08-31",
-          "value": 97452.54
+          "value": 97452.5
         },
         {
           "date": "2026-09-01",
-          "value": 93699.09
+          "value": 93699.12
         },
         {
           "date": "2026-09-02",
@@ -6400,47 +6403,47 @@ window.DASH = {
         },
         {
           "date": "2026-09-03",
-          "value": 97601.61
+          "value": 97601.59
         },
         {
           "date": "2026-09-04",
-          "value": 98062.25
+          "value": 98062.33
         },
         {
           "date": "2026-09-08",
-          "value": 97777.69
+          "value": 97777.79
         },
         {
           "date": "2026-09-09",
-          "value": 96951.16
+          "value": 96951.15
         },
         {
           "date": "2026-09-10",
-          "value": 93780.41
+          "value": 93780.47
         },
         {
           "date": "2026-09-11",
-          "value": 96178.81
+          "value": 96178.89
         },
         {
           "date": "2026-09-14",
-          "value": 93861.73
+          "value": 93861.69
         },
         {
           "date": "2026-09-15",
-          "value": 92005.44
+          "value": 92005.37
         },
         {
           "date": "2026-09-16",
-          "value": 92046.03
+          "value": 92045.98
         },
         {
           "date": "2026-09-17",
-          "value": 96720.77
+          "value": 96720.85
         },
         {
           "date": "2026-09-18",
-          "value": 98428.13
+          "value": 98428.08
         },
         {
           "date": "2026-09-21",
@@ -6448,67 +6451,67 @@ window.DASH = {
         },
         {
           "date": "2026-09-22",
-          "value": 109525.7
+          "value": 109525.66
         },
         {
           "date": "2026-09-23",
-          "value": 106791.42
+          "value": 106791.47
         },
         {
           "date": "2026-09-24",
-          "value": 106682.81
+          "value": 106682.86
         },
         {
           "date": "2026-09-25",
-          "value": 108067.6
+          "value": 108067.67
         },
         {
           "date": "2026-09-28",
-          "value": 104592.06
+          "value": 104592.01
         },
         {
           "date": "2026-09-29",
-          "value": 105162.26
+          "value": 105162.32
         },
         {
           "date": "2026-09-30",
-          "value": 105936.12
+          "value": 105936.08
         },
         {
           "date": "2026-10-01",
-          "value": 106886.46
+          "value": 106886.45
         },
         {
           "date": "2026-10-02",
-          "value": 109981.86
+          "value": 109981.9
         },
         {
           "date": "2026-10-06",
-          "value": 114380.59
+          "value": 114380.54
         },
         {
           "date": "2026-10-07",
-          "value": 113525.28
+          "value": 113525.29
         },
         {
           "date": "2026-10-08",
-          "value": 108922.91
+          "value": 108922.92
         },
         {
           "date": "2026-10-09",
-          "value": 110348.42
+          "value": 110348.48
         },
         {
           "date": "2026-10-13",
-          "value": 106995.07
+          "value": 106995.06
         },
         {
           "date": "2026-10-14",
-          "value": 100627.77
+          "value": 100627.81
         },
         {
           "date": "2026-10-15",
-          "value": 100220.48
+          "value": 100220.49
         },
         {
           "date": "2026-10-16",
@@ -6520,11 +6523,11 @@ window.DASH = {
         },
         {
           "date": "2026-10-20",
-          "value": 95590.95
+          "value": 95591.0
         },
         {
           "date": "2026-10-21",
-          "value": 98577.74
+          "value": 98577.71
         },
         {
           "date": "2026-10-22",
@@ -6532,11 +6535,11 @@ window.DASH = {
         },
         {
           "date": "2026-10-23",
-          "value": 89997.5
+          "value": 89997.52
         },
         {
           "date": "2026-10-26",
-          "value": 92902.84
+          "value": 92902.87
         },
         {
           "date": "2026-10-27",
@@ -6544,97 +6547,97 @@ window.DASH = {
         },
         {
           "date": "2026-10-28",
-          "value": 98238.34
+          "value": 98238.39
         },
         {
           "date": "2026-10-29",
-          "value": 94029.67
+          "value": 94029.72
         },
         {
           "date": "2026-10-30",
-          "value": 84186.83
+          "value": 84186.81
         },
         {
           "date": "2026-11-03",
-          "value": 82204.69
+          "value": 82204.72
         },
         {
           "date": "2026-11-04",
-          "value": 84499.09
+          "value": 84499.15
         },
         {
           "date": "2026-11-05",
-          "value": 68519.75
+          "value": 68519.71
         },
         {
           "date": "2026-11-06",
-          "value": 70936.33
+          "value": 70936.39
         },
         {
           "date": "2026-11-10",
-          "value": 76787.73
+          "value": 76787.7
         },
         {
           "date": "2026-11-11",
-          "value": 82055.35
+          "value": 82055.36
         },
         {
           "date": "2026-11-12",
-          "value": 81295.07
+          "value": 81295.09
         },
         {
           "date": "2026-11-13",
-          "value": 78308.28
+          "value": 78308.25
         },
         {
           "date": "2026-11-20",
-          "value": 55934.49
+          "value": 55934.44
         },
         {
           "date": "2026-12-01",
-          "value": 72131.05
+          "value": 72131.1
         },
         {
           "date": "2026-12-03",
-          "value": 72864.17
+          "value": 72864.12
         },
         {
           "date": "2026-12-10",
-          "value": 60251.76
+          "value": 60251.72
         },
         {
           "date": "2026-12-11",
-          "value": 62342.51
+          "value": 62342.57
         },
         {
           "date": "2026-12-14",
-          "value": 59817.32
+          "value": 59817.28
         },
         {
           "date": "2026-12-15",
-          "value": 58296.77
+          "value": 58296.74
         },
         {
           "date": "2026-12-17",
-          "value": 69931.68
+          "value": 69931.65
         },
         {
           "date": "2026-12-18",
-          "value": 73149.27
+          "value": 73149.34
         },
         {
           "date": "2026-12-22",
-          "value": 73570.14
+          "value": 70705.54
         },
         {
           "date": "2026-12-23",
-          "value": 72076.74
+          "value": 73206.16
         }
       ],
       "summary": {
-        "total_return_pct": -27.92,
+        "total_return_pct": -26.79,
         "max_drawdown_pct": -51.1,
-        "sharpe_annualized": -0.63
+        "sharpe_annualized": -0.57
       }
     },
     "MUU": {
@@ -7018,8 +7021,12 @@ window.DASH = {
           "value": 61206.19
         },
         {
+          "date": "2026-12-22",
+          "value": 57008.96
+        },
+        {
           "date": "2026-12-23",
-          "value": 56336.59
+          "value": 56479.22
         }
       ],
       "aligned": [
@@ -7321,15 +7328,15 @@ window.DASH = {
         },
         {
           "date": "2026-12-22",
-          "value": 61206.19
+          "value": 57008.96
         },
         {
           "date": "2026-12-23",
-          "value": 56336.59
+          "value": 56479.22
         }
       ],
       "summary": {
-        "total_return_pct": -43.66,
+        "total_return_pct": -43.52,
         "max_drawdown_pct": -75.77,
         "sharpe_annualized": -0.05
       }
@@ -7642,7 +7649,7 @@ window.DASH = {
     },
     "mode": "execute",
     "gauge": {
-      "index": 51,
+      "index": 49,
       "label": "Neutral"
     },
     "calibration": {
@@ -7660,25 +7667,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-23 19:28:28",
+    "asof": "2026-12-24 07:05:15",
     "big_stories": [
       {
-        "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html?.tsrc=rss",
-        "ts": 1798051528,
-        "when": "Dec 23, 06:45 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nears-record-high-183454993.html?.tsrc=rss",
-        "ts": 1798050894,
-        "when": "Dec 23, 06:34 PM",
+        "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-doubters-overlooked-042038571.html?.tsrc=rss",
+        "ts": 1798086038,
+        "when": "Dec 24, 04:20 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7687,13 +7682,25 @@ window.DASH = {
           "T2",
           "T14"
         ],
+        "sent": "negative"
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html?.tsrc=rss",
+        "ts": 1798059464,
+        "when": "Dec 23, 08:57 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
         "sent": "neutral"
       },
       {
-        "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/funds-semiconductor-exposure-fit-big-150917810.html?.tsrc=rss",
-        "ts": 1798038557,
-        "when": "Dec 23, 03:09 PM",
+        "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+        "link": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss",
+        "ts": 1798057942,
+        "when": "Dec 23, 08:32 PM",
         "ticker": "SMH",
         "industry": "Semis",
         "theory": [
@@ -7702,7 +7709,7 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "positive"
+        "sent": "neutral"
       },
       {
         "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
@@ -7731,6 +7738,108 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-doubters-overlooked-042038571.html?.tsrc=rss",
+        "ts": 1798086038,
+        "when": "Dec 24, 04:20 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html?.tsrc=rss",
+        "ts": 1798059464,
+        "when": "Dec 23, 08:57 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Is Buying Commvault Stock Near A High A Mistake?",
+        "link": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23?.tsrc=rss",
+        "ts": 1798059303,
+        "when": "Dec 23, 08:55 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
+        "ts": 1798058922,
+        "when": "Dec 23, 08:48 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+        "ts": 1798058562,
+        "when": "Dec 23, 08:42 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Is The GARP ETF Riskier Than The S&P 500?",
+        "link": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23?.tsrc=rss",
+        "ts": 1798058405,
+        "when": "Dec 23, 08:40 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+        "link": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss",
+        "ts": 1798057942,
+        "when": "Dec 23, 08:32 PM",
+        "ticker": "SMH",
+        "industry": "Semis",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html?.tsrc=rss",
@@ -8026,81 +8135,6 @@ window.DASH = {
         "sent": "positive"
       },
       {
-        "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test",
-        "link": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-nears-record-high-palantir-s-european-ai-ambitions-reportedly-face-a-trust-test/cNdKKKBRaee?.tsrc=rss",
-        "ts": 1798017970,
-        "when": "Dec 23, 09:26 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-pltr-stock-could-31-091054893.html?.tsrc=rss",
-        "ts": 1798017054,
-        "when": "Dec 23, 09:10 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Two Thirds of Companies Build AI Agents, but “Only 10 Percent Have Deployed” Widely, Sterner Says. Microsoft Can Sell",
-        "link": "https://www.tikr.com/blog/two-thirds-of-companies-build-ai-agents-but-only-10-percent-have-deployed-widely-sterner-says-microsoft-can-sell?ref=yahoofinance&tlnk=yf-261223-vvwjmcjg&.tsrc=rss",
-        "ts": 1798012021,
-        "when": "Dec 23, 07:47 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights JPMorgan, Palantir, Caterpillar, Kingsway and ImmuCell",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-jpmorgan-073900321.html?.tsrc=rss",
-        "ts": 1798011540,
-        "when": "Dec 23, 07:39 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Is Palantir Stock a Buy as It Nears a Record High?",
-        "link": "https://www.fool.com/investing/2026/12/23/is-palantir-stock-a-buy-as-it-nears-a-record-high/?.tsrc=rss",
-        "ts": 1798009502,
-        "when": "Dec 23, 07:05 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
         "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-warns-chip-stock-selling-201853331.html?.tsrc=rss",
         "ts": 1797970733,
@@ -8144,28 +8178,6 @@ window.DASH = {
           "T14"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Edge Higher Pre-Bell Tuesday",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-edge-higher-142033995.html?.tsrc=rss",
-        "ts": 1797949233,
-        "when": "Dec 22, 02:20 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "GLD Is About 33% Below Its High; T-Bills Gained",
-        "link": "https://www.trefis.com/stock/gld/articles/637344/gld-or-sgov-for-safe-money-gold-buyers-of-1980-to-1994-trailed-t-bills/2026-12-22?.tsrc=rss",
-        "ts": 1797948005,
-        "when": "Dec 22, 02:00 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "positive"
       }
     ]
   },
