@@ -143,21 +143,21 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 3.2,
-        "score": 2.6,
+        "prev_score": 2.6,
+        "score": 3.3,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 1.4,
+        "prev_score": 1.5,
         "score": 1.5,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.8,
+        "prev_score": 1.7,
         "score": 1.7,
         "days_above": 0,
         "confirmed": false,
@@ -171,14 +171,14 @@ window.DASH = {
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.6,
+        "prev_score": 3.7,
         "score": 3.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F7": {
-        "prev_score": 1.6,
+        "prev_score": 1.7,
         "score": 1.7,
         "days_above": 0,
         "confirmed": false,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1798183602,
+    "asof_ts": 1798268395,
     "refresh_interval": 1440
   },
   "asof": "2026-12-23",
@@ -3571,9 +3571,39 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 3.3,
+      "level": 0.081,
+      "velocity": {
+        "label": "5d velocity",
+        "value": 0.0021,
+        "pct": 0.773
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.081
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-26",
+      "degraded": false,
+      "trend_dir": "rising"
     },
     {
       "id": "F1",
@@ -3607,7 +3637,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3643,39 +3673,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 2.6,
-      "level": 0.081,
-      "velocity": {
-        "label": "5d velocity",
-        "value": -0.0016,
-        "pct": 0.529
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.081
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-25",
-      "degraded": false,
-      "trend_dir": "falling"
     },
     {
       "id": "F8",
@@ -3707,7 +3707,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3738,7 +3738,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3768,7 +3768,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3803,7 +3803,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -3813,11 +3813,11 @@ window.DASH = {
     "label": "Neutral"
   },
   "complacency": {
-    "index": 0.295,
+    "index": 0.268,
     "valuation_stretch": 0.669,
-    "fear_term": 0.442,
-    "divergence": 0.373,
-    "fear_avg": 3.23,
+    "fear_term": 0.4,
+    "divergence": 0.401,
+    "fear_avg": 3.4,
     "regime": "watchful",
     "note": "Calm but watchful - some macro stress under the surface. Keep the hedge stack on.",
     "pay_check": {
@@ -7687,13 +7687,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-25 07:26:42",
+    "asof": "2026-12-26 06:59:55",
     "big_stories": [
       {
-        "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-        "link": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
-        "ts": 1798182517,
-        "when": "Dec 25, 07:08 AM",
+        "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
+        "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html?.tsrc=rss",
+        "ts": 1798243205,
+        "when": "Dec 26, 12:00 AM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7758,6 +7758,96 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
+        "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html?.tsrc=rss",
+        "ts": 1798243205,
+        "when": "Dec 26, 12:00 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Michael Burry is buying a chip supplier to Google",
+        "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
+        "ts": 1798224420,
+        "when": "Dec 25, 06:47 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+        "link": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
+        "ts": 1798216088,
+        "when": "Dec 25, 04:28 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html?.tsrc=rss",
+        "ts": 1798213203,
+        "when": "Dec 25, 03:40 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+        "link": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
+        "ts": 1798210328,
+        "when": "Dec 25, 02:52 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir’s Cult Premium vs. Western Digital’s 69.2% Margin—One of These Multiples Is Fiction",
+        "link": "https://247wallst.com/investing/2026/12/25/palantirs-cult-premium-vs-western-digitals-69-2-margin-one-of-these-multiples-is-fiction/?.tsrc=rss",
+        "ts": 1798205230,
+        "when": "Dec 25, 01:27 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
         "link": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
@@ -7993,51 +8083,6 @@ window.DASH = {
         "sent": "negative"
       },
       {
-        "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html?.tsrc=rss",
-        "ts": 1798058922,
-        "when": "Dec 23, 08:48 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
-        "ts": 1798058562,
-        "when": "Dec 23, 08:42 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
-        "title": "Is The GARP ETF Riskier Than The S&P 500?",
-        "link": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23?.tsrc=rss",
-        "ts": 1798058405,
-        "when": "Dec 23, 08:40 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
         "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
         "link": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss",
         "ts": 1798057942,
@@ -8063,51 +8108,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nears-record-high-183454993.html?.tsrc=rss",
-        "ts": 1798050894,
-        "when": "Dec 23, 06:34 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Not Nvidia. Not Palantir. The Hottest Big Stock of 2026 Is a Vaccine Maker -- Recently Up 720%!",
-        "link": "https://www.fool.com/investing/2026/12/23/not-nvidia-not-palantir-hottest-big-stock-2026-is-vaccine-maker-recently-up-720/?.tsrc=rss",
-        "ts": 1798039202,
-        "when": "Dec 23, 03:20 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Open-Source Intelligence (OSINT) Fusion for Defense Intelligence Market Forecast to Grow from $5.68 Billion (2026) to $9.75 Billion by 2030, Profiling Palantir, BAE Systems, Thales & 20 Other Key Players",
-        "link": "https://finance.yahoo.com/technology/ai/articles/open-source-intelligence-osint-fusion-151500676.html?.tsrc=rss",
-        "ts": 1798038900,
-        "when": "Dec 23, 03:15 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
       },
       {
         "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
