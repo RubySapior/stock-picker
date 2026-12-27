@@ -143,7 +143,7 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 2.6,
+        "prev_score": 3.3,
         "score": 3.3,
         "days_above": 0,
         "confirmed": false,
@@ -165,7 +165,7 @@ window.DASH = {
       },
       "F5": {
         "prev_score": 2.8,
-        "score": 2.8,
+        "score": 2.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1798268395,
+    "asof_ts": 1798354382,
     "refresh_interval": 1440
   },
   "asof": "2026-12-23",
@@ -3571,7 +3571,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3601,9 +3601,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F1",
@@ -3637,7 +3637,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3645,18 +3645,18 @@ window.DASH = {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 2.8,
-      "level": 0.485,
+      "score": 2.7,
+      "level": 0.466,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0071,
-        "pct": 0.443
+        "value": -0.0108,
+        "pct": 0.416
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.443
+          "value": 0.416
         },
         {
           "label": "Gold 1d momentum",
@@ -3673,7 +3673,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3707,7 +3707,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3738,7 +3738,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3768,7 +3768,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3803,7 +3803,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -5260,11 +5260,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.59
+          "value": 100392.58
         },
         {
           "date": "2026-08-13",
-          "value": 101553.67
+          "value": 101553.69
         },
         {
           "date": "2026-08-14",
@@ -5288,7 +5288,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.31
+          "value": 98969.29
         },
         {
           "date": "2026-08-24",
@@ -5336,7 +5336,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.43
+          "value": 99367.42
         },
         {
           "date": "2026-09-10",
@@ -5650,11 +5650,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.59
+          "value": 100392.58
         },
         {
           "date": "2026-08-13",
-          "value": 101553.67
+          "value": 101553.69
         },
         {
           "date": "2026-08-14",
@@ -5678,7 +5678,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.31
+          "value": 98969.29
         },
         {
           "date": "2026-08-24",
@@ -5726,7 +5726,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.43
+          "value": 99367.42
         },
         {
           "date": "2026-09-10",
@@ -7687,13 +7687,13 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-26 06:59:55",
+    "asof": "2026-12-27 06:53:02",
     "big_stories": [
       {
-        "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
-        "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html?.tsrc=rss",
-        "ts": 1798243205,
-        "when": "Dec 26, 12:00 AM",
+        "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
+        "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
+        "ts": 1798326422,
+        "when": "Dec 26, 11:07 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7702,7 +7702,32 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "negative"
+        "sent": "neutral"
+      },
+      {
+        "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+        "link": "https://247wallst.com/investing/2026/12/26/linked-to-nvidias-top-job-arms-ceo-is-now-up-for-a-273-million-package/?.tsrc=rss",
+        "ts": 1798300658,
+        "when": "Dec 26, 03:57 PM",
+        "ticker": "SMH",
+        "industry": "Semis",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+        "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+        "ts": 1798297709,
+        "when": "Dec 26, 03:08 PM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
       },
       {
         "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
@@ -7713,21 +7738,6 @@ window.DASH = {
         "industry": "Consumer Disc.",
         "theory": [
           "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-        "link": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html?.tsrc=rss",
-        "ts": 1798110810,
-        "when": "Dec 24, 11:13 AM",
-        "ticker": "SMH",
-        "industry": "Semis",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
         ],
         "sent": "neutral"
       },
@@ -7745,19 +7755,124 @@ window.DASH = {
           "T14"
         ],
         "sent": "positive"
+      }
+    ],
+    "feed": [
+      {
+        "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
+        "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
+        "ts": 1798326422,
+        "when": "Dec 26, 11:07 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
       },
       {
-        "title": "GLD Is About 33% Below Its High; T-Bills Gained",
-        "link": "https://www.trefis.com/stock/gld/articles/637344/gld-or-sgov-for-safe-money-gold-buyers-of-1980-to-1994-trailed-t-bills/2026-12-22?.tsrc=rss",
-        "ts": 1797948005,
-        "when": "Dec 22, 02:00 PM",
+        "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+        "link": "https://www.thestreet.com/technology/palantir-alex-karp-warning-to-wealthy-americans-who-benefits-from-ai-boom?.tsrc=rss",
+        "ts": 1798326420,
+        "when": "Dec 26, 11:07 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+        "link": "https://247wallst.com/investing/2026/12/26/linked-to-nvidias-top-job-arms-ceo-is-now-up-for-a-273-million-package/?.tsrc=rss",
+        "ts": 1798300658,
+        "when": "Dec 26, 03:57 PM",
+        "ticker": "SMH",
+        "industry": "Semis",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+        "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+        "ts": 1798297709,
+        "when": "Dec 26, 03:08 PM",
         "ticker": "SGOV",
         "industry": "Equities",
         "theory": [],
         "sent": "positive"
-      }
-    ],
-    "feed": [
+      },
+      {
+        "title": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
+        "link": "https://www.fool.com/coverage/better-buy/2026/12/26/okta-vs-palantir-technologies-which-infrastructure-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "ts": 1798293306,
+        "when": "Dec 26, 01:55 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Michael Dell Wins CEO of the Year. The Last Winner’s Stock Fell 47%",
+        "link": "https://beincrypto.com/michael-dell-ceo-of-the-year/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "ts": 1798291976,
+        "when": "Dec 26, 01:32 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?",
+        "link": "https://www.tikr.com/blog/opinion-the-street-is-massively-mispricing-microsofts-2027-growth-per-dan-niles-time-to-buy?ref=yahoofinance&tlnk=yf-261226-3284fmj9&.tsrc=rss",
+        "ts": 1798267622,
+        "when": "Dec 26, 06:47 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?",
+        "link": "https://www.tikr.com/blog/palantirs-alex-karp-refounded-his-company-lifting-growth-to-nearly-100-can-it-justify-the-premium?ref=yahoofinance&tlnk=yf-261226-gpw92x8r&.tsrc=rss",
+        "ts": 1798263768,
+        "when": "Dec 26, 05:42 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
       {
         "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
         "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html?.tsrc=rss",
@@ -7966,66 +8081,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Insider Selling on Palantir Spooks the Crowd; It Hasn’t Slowed My Buying",
-        "link": "https://247wallst.com/investing/2026/12/24/insider-selling-on-palantir-spooks-the-crowd-it-hasnt-slowed-my-buying/?.tsrc=rss",
-        "ts": 1798126057,
-        "when": "Dec 24, 03:27 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
-        "link": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now?.tsrc=rss",
-        "ts": 1798118116,
-        "when": "Dec 24, 01:15 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
-        "link": "https://247wallst.com/investing/2026/12/24/nebius-eyes-pre-tax-breakeven-by-2027-the-funding-shift-bulls-watch/?.tsrc=rss",
-        "ts": 1798118104,
-        "when": "Dec 24, 01:15 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-        "link": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
-        "ts": 1798117200,
-        "when": "Dec 24, 01:00 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
         "link": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html?.tsrc=rss",
         "ts": 1798110810,
@@ -8041,21 +8096,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-doubters-overlooked-042038571.html?.tsrc=rss",
-        "ts": 1798086038,
-        "when": "Dec 24, 04:20 AM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
         "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html?.tsrc=rss",
         "ts": 1798059464,
@@ -8066,21 +8106,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "Is Buying Commvault Stock Near A High A Mistake?",
-        "link": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23?.tsrc=rss",
-        "ts": 1798059303,
-        "when": "Dec 23, 08:55 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
       },
       {
         "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
@@ -8165,33 +8190,6 @@ window.DASH = {
           "T14"
         ],
         "sent": "positive"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html?.tsrc=rss",
-        "ts": 1797972827,
-        "when": "Dec 22, 08:53 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-warns-chip-stock-selling-201853331.html?.tsrc=rss",
-        "ts": 1797970733,
-        "when": "Dec 22, 08:18 PM",
-        "ticker": "SMH",
-        "industry": "Semis",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
       }
     ]
   },
