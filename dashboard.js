@@ -144,7 +144,7 @@ window.DASH = {
       },
       "F2": {
         "prev_score": 3.3,
-        "score": 3.3,
+        "score": 1.7,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -164,8 +164,8 @@ window.DASH = {
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 2.8,
-        "score": 2.7,
+        "prev_score": 2.7,
+        "score": 2.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1798354382,
+    "asof_ts": 1798444013,
     "refresh_interval": 1440
   },
   "asof": "2026-12-23",
@@ -3571,37 +3571,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
-      "degraded": false,
-      "trend_dir": "flat"
-    },
-    {
-      "id": "F2",
-      "name": "Yen-carry unwind",
-      "type": "episodic",
-      "score": 3.3,
-      "level": 0.081,
-      "velocity": {
-        "label": "5d velocity",
-        "value": 0.0021,
-        "pct": 0.773
-      },
-      "trend": null,
-      "signals": [
-        {
-          "label": "Yen strength (FXY level)",
-          "value": 0.081
-        }
-      ],
-      "theory_ids": [
-        "T18"
-      ],
-      "hedge_ticks": [
-        "FXY",
-        "DBMF"
-      ],
-      "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3637,7 +3607,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3645,18 +3615,18 @@ window.DASH = {
       "id": "F5",
       "name": "War / energy shock",
       "type": "episodic",
-      "score": 2.7,
-      "level": 0.466,
+      "score": 2.9,
+      "level": 0.499,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0108,
-        "pct": 0.416
+        "value": -0.0021,
+        "pct": 0.463
       },
       "trend": null,
       "signals": [
         {
           "label": "Crude 5d momentum",
-          "value": 0.416
+          "value": 0.463
         },
         {
           "label": "Gold 1d momentum",
@@ -3673,9 +3643,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
-      "trend_dir": "flat"
+      "trend_dir": "rising"
     },
     {
       "id": "F8",
@@ -3707,9 +3677,39 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
+    },
+    {
+      "id": "F2",
+      "name": "Yen-carry unwind",
+      "type": "episodic",
+      "score": 1.7,
+      "level": 0.081,
+      "velocity": {
+        "label": "5d velocity",
+        "value": -0.0076,
+        "pct": 0.216
+      },
+      "trend": null,
+      "signals": [
+        {
+          "label": "Yen strength (FXY level)",
+          "value": 0.081
+        }
+      ],
+      "theory_ids": [
+        "T18"
+      ],
+      "hedge_ticks": [
+        "FXY",
+        "DBMF"
+      ],
+      "sizing": null,
+      "asof": "2026-12-28",
+      "degraded": false,
+      "trend_dir": "falling"
     },
     {
       "id": "F4",
@@ -3738,7 +3738,7 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3768,7 +3768,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3803,7 +3803,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2026-12-27",
+      "asof": "2026-12-28",
       "degraded": false,
       "trend_dir": "flat"
     }
@@ -3813,11 +3813,11 @@ window.DASH = {
     "label": "Neutral"
   },
   "complacency": {
-    "index": 0.268,
+    "index": 0.29,
     "valuation_stretch": 0.669,
-    "fear_term": 0.4,
-    "divergence": 0.401,
-    "fear_avg": 3.4,
+    "fear_term": 0.433,
+    "divergence": 0.379,
+    "fear_avg": 3.27,
     "regime": "watchful",
     "note": "Calm but watchful - some macro stress under the surface. Keep the hedge stack on.",
     "pay_check": {
@@ -5260,11 +5260,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.58
+          "value": 100392.59
         },
         {
           "date": "2026-08-13",
-          "value": 101553.69
+          "value": 101553.67
         },
         {
           "date": "2026-08-14",
@@ -5288,7 +5288,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.29
+          "value": 98969.31
         },
         {
           "date": "2026-08-24",
@@ -5336,7 +5336,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.42
+          "value": 99367.43
         },
         {
           "date": "2026-09-10",
@@ -5650,11 +5650,11 @@ window.DASH = {
         },
         {
           "date": "2026-08-12",
-          "value": 100392.58
+          "value": 100392.59
         },
         {
           "date": "2026-08-13",
-          "value": 101553.69
+          "value": 101553.67
         },
         {
           "date": "2026-08-14",
@@ -5678,7 +5678,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-21",
-          "value": 98969.29
+          "value": 98969.31
         },
         {
           "date": "2026-08-24",
@@ -5726,7 +5726,7 @@ window.DASH = {
         },
         {
           "date": "2026-09-09",
-          "value": 99367.42
+          "value": 99367.43
         },
         {
           "date": "2026-09-10",
@@ -7687,13 +7687,25 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2026-12-27 06:53:02",
+    "asof": "2026-12-28 07:46:53",
     "big_stories": [
       {
-        "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-        "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
-        "ts": 1798326422,
-        "when": "Dec 26, 11:07 PM",
+        "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-lists-5-market-opportunities-180452446.html?.tsrc=rss",
+        "ts": 1798394692,
+        "when": "Dec 27, 06:04 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+        "link": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it?ref=yahoofinance&tlnk=yf-261227-r3q3r9vj&.tsrc=rss",
+        "ts": 1798385771,
+        "when": "Dec 27, 03:36 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7730,18 +7742,6 @@ window.DASH = {
         "sent": "positive"
       },
       {
-        "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html?.tsrc=rss",
-        "ts": 1798132522,
-        "when": "Dec 24, 05:15 PM",
-        "ticker": "XLY",
-        "industry": "Consumer Disc.",
-        "theory": [
-          "T13"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
         "link": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
         "ts": 1798018142,
@@ -7758,6 +7758,63 @@ window.DASH = {
       }
     ],
     "feed": [
+      {
+        "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-lists-5-market-opportunities-180452446.html?.tsrc=rss",
+        "ts": 1798394692,
+        "when": "Dec 27, 06:04 PM",
+        "ticker": "XLY",
+        "industry": "Consumer Disc.",
+        "theory": [
+          "T13"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+        "link": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it?ref=yahoofinance&tlnk=yf-261227-r3q3r9vj&.tsrc=rss",
+        "ts": 1798385771,
+        "when": "Dec 27, 03:36 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
+        "link": "https://www.fool.com/investing/2026/12/27/prediction-palo-alto-networks-will-be-worth-more-than-palantir-by-the-end-of-2027/?.tsrc=rss",
+        "ts": 1798381861,
+        "when": "Dec 27, 02:31 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir Just Set an All-Time High. Is It a Buy for 2027?",
+        "link": "https://www.fool.com/investing/2026/12/27/palantir-just-set-an-all-time-high-is-it-a-buy-for-2027/?.tsrc=rss",
+        "ts": 1798377721,
+        "when": "Dec 27, 01:22 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
         "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
@@ -8051,36 +8108,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "The Grinch's Portfolio: 3 Stocks to Consider Shorting in the New Year",
-        "link": "https://www.marketbeat.com/articles/the-grinchs-portfolio-3-stocks-to-consider-shorting-in-the-new-year/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "ts": 1798130400,
-        "when": "Dec 24, 04:40 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
-        "link": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/?.tsrc=rss",
-        "ts": 1798127621,
-        "when": "Dec 24, 03:53 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
         "link": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html?.tsrc=rss",
         "ts": 1798110810,
@@ -8160,36 +8187,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "neutral"
-      },
-      {
-        "title": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/semiconductor-etfs-risk-us-congress-130000243.html?.tsrc=rss",
-        "ts": 1798030800,
-        "when": "Dec 23, 01:00 PM",
-        "ticker": "SMH",
-        "industry": "Semis",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "negative"
-      },
-      {
-        "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
-        "link": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
-        "ts": 1798018142,
-        "when": "Dec 23, 09:29 AM",
-        "ticker": "DRAM",
-        "industry": "AI Memory/HBM",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
       }
     ]
   },
