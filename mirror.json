@@ -9,9 +9,9 @@
       "ticker": "SGOV",
       "sleeve": "Short-Term Bonds (SGOV)",
       "buy_date": "2026-08-11",
-      "shares": 541.915963,
-      "current_value": 54412.37,
-      "pct_of_book": 60.79,
+      "shares": 542.771341,
+      "current_value": 54498.26,
+      "pct_of_book": 60.88,
       "theory_ids": []
     },
     {
@@ -844,6 +844,16 @@
       "price": 100.39,
       "amount": 1.44,
       "reason": "DIV $1.44 (0.170/sh x 8.4907) -> SGOV 0.0143 sh @ 100.39"
+    },
+    {
+      "ts": "2026-12-31 07:43:42",
+      "type": "dividend",
+      "ticker": "DRAM",
+      "action": "sgov",
+      "shares": 0.8554,
+      "price": 100.4,
+      "amount": 85.88,
+      "reason": "DIV $85.88 (0.686/sh x 125.1855) -> SGOV 0.8554 sh @ 100.40"
     }
   ]
 }
