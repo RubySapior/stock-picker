@@ -143,49 +143,49 @@ window.DASH = {
         "last_above_date": null
       },
       "F2": {
-        "prev_score": 1.9,
-        "score": 2.0,
+        "prev_score": 2.0,
+        "score": 1.9,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F3": {
-        "prev_score": 2.1,
+        "prev_score": 2.4,
         "score": 2.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F4": {
-        "prev_score": 1.8,
+        "prev_score": 2.4,
         "score": 2.4,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F5": {
-        "prev_score": 2.4,
+        "prev_score": 3.0,
         "score": 3.0,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F6": {
-        "prev_score": 3.9,
+        "prev_score": 4.5,
         "score": 4.5,
-        "days_above": 1,
+        "days_above": 2,
         "confirmed": false,
-        "last_above_date": "2027-01-01"
+        "last_above_date": "2027-01-02"
       },
       "F7": {
-        "prev_score": 2.4,
+        "prev_score": 1.6,
         "score": 1.6,
         "days_above": 0,
         "confirmed": false,
         "last_above_date": null
       },
       "F8": {
-        "prev_score": 2.4,
+        "prev_score": 2.5,
         "score": 2.5,
         "days_above": 0,
         "confirmed": false,
@@ -633,7 +633,7 @@ window.DASH = {
       "cash_buffer_usd": 500.0,
       "shadow_mode": true
     },
-    "asof_ts": 1798790019,
+    "asof_ts": 1798875178,
     "refresh_interval": 1440
   },
   "asof": "2026-12-30",
@@ -3628,9 +3628,9 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F1",
@@ -3664,7 +3664,7 @@ window.DASH = {
         "ZROZ"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3700,9 +3700,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F8",
@@ -3734,7 +3734,7 @@ window.DASH = {
         "BTAL"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3769,9 +3769,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F4",
@@ -3800,20 +3800,20 @@ window.DASH = {
         "SGOV"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
-      "trend_dir": "rising"
+      "trend_dir": "flat"
     },
     {
       "id": "F2",
       "name": "Yen-carry unwind",
       "type": "episodic",
-      "score": 2.0,
+      "score": 1.9,
       "level": 0.023,
       "velocity": {
         "label": "5d velocity",
-        "value": -0.0046,
-        "pct": 0.333
+        "value": -0.0051,
+        "pct": 0.314
       },
       "trend": null,
       "signals": [
@@ -3830,7 +3830,7 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
       "trend_dir": "flat"
     },
@@ -3860,9 +3860,9 @@ window.DASH = {
         "DBMF"
       ],
       "sizing": null,
-      "asof": "2027-01-01",
+      "asof": "2027-01-02",
       "degraded": false,
-      "trend_dir": "falling"
+      "trend_dir": "flat"
     }
   ],
   "fear_greed": {
@@ -6855,7 +6855,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-24",
-          "value": 108938.16
+          "value": 108938.57
         },
         {
           "date": "2026-08-25",
@@ -6875,7 +6875,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-31",
-          "value": 119515.84
+          "value": 119516.25
         },
         {
           "date": "2026-09-01",
@@ -7051,7 +7051,7 @@ window.DASH = {
         },
         {
           "date": "2026-11-02",
-          "value": 83537.23
+          "value": 83536.82
         },
         {
           "date": "2026-11-03",
@@ -7261,7 +7261,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-24",
-          "value": 108938.16
+          "value": 108938.57
         },
         {
           "date": "2026-08-25",
@@ -7281,7 +7281,7 @@ window.DASH = {
         },
         {
           "date": "2026-08-31",
-          "value": 119515.84
+          "value": 119516.25
         },
         {
           "date": "2026-09-01",
@@ -7864,13 +7864,23 @@ window.DASH = {
     "enabled": true
   },
   "news": {
-    "asof": "2027-01-01 07:53:39",
+    "asof": "2027-01-02 07:32:58",
     "big_stories": [
       {
-        "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
-        "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/?.tsrc=rss",
-        "ts": 1798768621,
-        "when": "Jan 01, 01:57 AM",
+        "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+        "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+        "ts": 1798873382,
+        "when": "Jan 02, 07:03 AM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
+      },
+      {
+        "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+        "link": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss",
+        "ts": 1798820858,
+        "when": "Jan 01, 04:27 PM",
         "ticker": "SMH",
         "industry": "Semis",
         "theory": [
@@ -7882,10 +7892,10 @@ window.DASH = {
         "sent": "negative"
       },
       {
-        "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
-        "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/?.tsrc=rss",
-        "ts": 1798750059,
-        "when": "Dec 31, 08:47 PM",
+        "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+        "link": "https://www.tikr.com/blog/axon-made-about-1-billion-before-stock-pay-in-2024-2025-and-pretty-much-nothing-after-holders-pay-in-dilution?ref=yahoofinance&tlnk=yf-270101-v7ccp7fq&.tsrc=rss",
+        "ts": 1798820501,
+        "when": "Jan 01, 04:21 PM",
         "ticker": "PLTR",
         "industry": "AI Software",
         "theory": [
@@ -7894,7 +7904,7 @@ window.DASH = {
           "T2",
           "T14"
         ],
-        "sent": "positive"
+        "sent": "negative"
       },
       {
         "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
@@ -7922,19 +7932,119 @@ window.DASH = {
           "T14"
         ],
         "sent": "positive"
+      }
+    ],
+    "feed": [
+      {
+        "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+        "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+        "ts": 1798873382,
+        "when": "Jan 02, 07:03 AM",
+        "ticker": "SGOV",
+        "industry": "Equities",
+        "theory": [],
+        "sent": "positive"
       },
       {
-        "title": "$500,000 In Cash Fund SGOV: Stay, Or Lock In A 5-Year Rate?",
-        "link": "https://www.trefis.com/stock/sgov/articles/639545/500-000-in-cash-fund-sgov-stay-or-lock-in-a-5-year-rate/2026-12-30?.tsrc=rss",
-        "ts": 1798641927,
-        "when": "Dec 30, 02:45 PM",
+        "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+        "link": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss",
+        "ts": 1798820858,
+        "when": "Jan 01, 04:27 PM",
+        "ticker": "SMH",
+        "industry": "Semis",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+        "link": "https://www.tikr.com/blog/axon-made-about-1-billion-before-stock-pay-in-2024-2025-and-pretty-much-nothing-after-holders-pay-in-dilution?ref=yahoofinance&tlnk=yf-270101-v7ccp7fq&.tsrc=rss",
+        "ts": 1798820501,
+        "when": "Jan 01, 04:21 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "negative"
+      },
+      {
+        "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+        "link": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/?.tsrc=rss",
+        "ts": 1798810622,
+        "when": "Jan 01, 01:37 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "First IRA Withdrawal: Should You Wait Until April?",
+        "link": "https://www.trefis.com/stock/schd/articles/640952/first-ira-withdrawal-should-you-wait-until-april/2027-01-01?.tsrc=rss",
+        "ts": 1798809334,
+        "when": "Jan 01, 01:15 PM",
         "ticker": "SGOV",
         "industry": "Equities",
         "theory": [],
         "sent": "neutral"
-      }
-    ],
-    "feed": [
+      },
+      {
+        "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+        "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31?.tsrc=rss",
+        "ts": 1798808132,
+        "when": "Jan 01, 12:55 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
+      {
+        "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy?",
+        "link": "https://www.tikr.com/blog/palantir-guided-to-91-revenue-growth-but-its-stock-is-up-just-18-in-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-270101-x58h38gr&.tsrc=rss",
+        "ts": 1798805267,
+        "when": "Jan 01, 12:07 PM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "positive"
+      },
+      {
+        "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?",
+        "link": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh&.tsrc=rss",
+        "ts": 1798804044,
+        "when": "Jan 01, 11:47 AM",
+        "ticker": "PLTR",
+        "industry": "AI Software",
+        "theory": [
+          "T1",
+          "T7",
+          "T2",
+          "T14"
+        ],
+        "sent": "neutral"
+      },
       {
         "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
         "link": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/?.tsrc=rss",
@@ -8218,72 +8328,12 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "Michael Burry Shorted Palantir Stock at $208. It Just Hit a One-Year High",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorted-palantir-stock-221222649.html?.tsrc=rss",
-        "ts": 1798668742,
-        "when": "Dec 30, 10:12 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Technologies (PLTR) Draws Fresh Short Interest, Is The AI Upside Already Priced In?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-draws-fresh-220737122.html?.tsrc=rss",
-        "ts": 1798668457,
-        "when": "Dec 30, 10:07 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
         "title": "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes",
         "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html?.tsrc=rss",
         "ts": 1798667258,
         "when": "Dec 30, 09:47 PM",
         "ticker": "SMH",
         "industry": "Semis",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "Palantir Technologies Inc. (PLTR) Gains As Market Dips: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-gains-214505875.html?.tsrc=rss",
-        "ts": 1798667105,
-        "when": "Dec 30, 09:45 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "positive"
-      },
-      {
-        "title": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-palantir-210927655.html?.tsrc=rss",
-        "ts": 1798664967,
-        "when": "Dec 30, 09:09 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
         "theory": [
           "T1",
           "T7",
@@ -8305,21 +8355,6 @@ window.DASH = {
         "sent": "neutral"
       },
       {
-        "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html?.tsrc=rss",
-        "ts": 1798662333,
-        "when": "Dec 30, 08:25 PM",
-        "ticker": "PLTR",
-        "industry": "AI Software",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
         "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-184844050.html?.tsrc=rss",
         "ts": 1798656524,
@@ -8330,41 +8365,6 @@ window.DASH = {
           "T13"
         ],
         "sent": "negative"
-      },
-      {
-        "title": "How Much ASML Do You Really Get Through 3 ETFs?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html?.tsrc=rss",
-        "ts": 1798654075,
-        "when": "Dec 30, 06:07 PM",
-        "ticker": "SMH",
-        "industry": "Semis",
-        "theory": [
-          "T1",
-          "T7",
-          "T2",
-          "T14"
-        ],
-        "sent": "neutral"
-      },
-      {
-        "title": "$500,000 In Cash Fund SGOV: Stay, Or Lock In A 5-Year Rate?",
-        "link": "https://www.trefis.com/stock/sgov/articles/639545/500-000-in-cash-fund-sgov-stay-or-lock-in-a-5-year-rate/2026-12-30?.tsrc=rss",
-        "ts": 1798641927,
-        "when": "Dec 30, 02:45 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "neutral"
-      },
-      {
-        "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
-        "link": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html?.tsrc=rss",
-        "ts": 1798640453,
-        "when": "Dec 30, 02:20 PM",
-        "ticker": "SGOV",
-        "industry": "Equities",
-        "theory": [],
-        "sent": "positive"
       }
     ]
   },
